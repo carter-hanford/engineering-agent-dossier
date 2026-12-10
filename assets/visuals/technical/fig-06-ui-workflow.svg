@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="t6 d6">
+<title id="t6">The frontend UI workflow</title>
+<desc id="d6">Four stages left to right: prototype variants, seam-based UI tests with four patterns, off-screen draw goldens, and diagnosing bugs.</desc>
+<defs>
+<pattern id="grid6" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#1A2A42" stroke-width="1"/></pattern>
+<style>.s{font-family:Inter,"Helvetica Neue",Arial,sans-serif}.m{font-family:"JetBrains Mono",Menlo,monospace}</style>
+</defs>
+<rect width="1600" height="900" fill="#0F1B2D"/>
+<rect width="1600" height="900" fill="url(#grid6)"/>
+<text x="64" y="90" class="m" font-size="16" fill="#F2A93B" letter-spacing="2">DOSSIER · FIG 06</text>
+<text x="64" y="146" class="s" font-size="44" font-weight="700" fill="#F4F1EA">The frontend UI workflow</text>
+<text x="64" y="184" class="s" font-size="22" fill="#9FB0C8">Settle the design first, then test what users see, check visuals off-screen, and debug at the right layer.</text>
+<line x1="64" y1="212" x2="1536" y2="212" stroke="#2A3D5A" stroke-width="1" stroke-linecap="round"/>
+<text x="1536" y="870" class="s" font-size="14" fill="#5E7391" text-anchor="end">engineering-agent-dossier · github.com/carter-hanford</text>
+<text x="64" y="870" class="s" font-size="14" fill="#5E7391">Source: ENGINEERING-AGENT-DOSSIER.md § 5</text>
+<rect x="64" y="236" width="338" height="590" rx="12" fill="#16263D" stroke="#2A3D5A" stroke-width="2"/>
+<circle cx="104" cy="276" r="16" fill="#F2A93B"/>
+<text x="104" y="282" class="s" font-size="18" font-weight="700" fill="#0F1B2D" text-anchor="middle">1</text>
+<text x="132" y="282" class="m" font-size="14" fill="#9FB0C8" letter-spacing="2">STAGE 1</text>
+<text x="88" y="332" class="s" font-size="24" font-weight="700" fill="#F4F1EA">Prototype first</text>
+<rect x="88" y="350" width="118.3" height="30" rx="15" fill="#9FB0C8" fill-opacity="0.14" stroke="#9FB0C8" stroke-width="1.5"/>
+<text x="147.2" y="370.4" class="m" font-size="15" fill="#F4F1EA" text-anchor="middle">/prototype</text>
+<path d="M408 531 L429 531" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M436 531 L426 536 L426 526 Z" fill="#9FB0C8"/>
+<rect x="442" y="236" width="338" height="590" rx="12" fill="#16263D" stroke="#2A3D5A" stroke-width="2"/>
+<circle cx="482" cy="276" r="16" fill="#F2A93B"/>
+<text x="482" y="282" class="s" font-size="18" font-weight="700" fill="#0F1B2D" text-anchor="middle">2</text>
+<text x="510" y="282" class="m" font-size="14" fill="#9FB0C8" letter-spacing="2">STAGE 2</text>
+<text x="466" y="332" class="s" font-size="24" font-weight="700" fill="#F4F1EA">Seam-based UI tests</text>
+<rect x="466" y="350" width="64.1" height="30" rx="15" fill="#9FB0C8" fill-opacity="0.14" stroke="#9FB0C8" stroke-width="1.5"/>
+<text x="498.1" y="370.4" class="m" font-size="15" fill="#F4F1EA" text-anchor="middle">/tdd</text>
+<path d="M786 531 L807 531" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M814 531 L804 536 L804 526 Z" fill="#9FB0C8"/>
+<rect x="820" y="236" width="338" height="590" rx="12" fill="#16263D" stroke="#2A3D5A" stroke-width="2"/>
+<circle cx="860" cy="276" r="16" fill="#F2A93B"/>
+<text x="860" y="282" class="s" font-size="18" font-weight="700" fill="#0F1B2D" text-anchor="middle">3</text>
+<text x="888" y="282" class="m" font-size="14" fill="#9FB0C8" letter-spacing="2">STAGE 3</text>
+<text x="844" y="332" class="s" font-size="24" font-weight="700" fill="#F4F1EA">Off-screen draw goldens</text>
+<rect x="844" y="350" width="127.3" height="30" rx="15" fill="#68D391" fill-opacity="0.14" stroke="#68D391" stroke-width="1.5"/>
+<text x="907.7" y="370.4" class="m" font-size="15" fill="#F4F1EA" text-anchor="middle">no emulator</text>
+<path d="M1164 531 L1185 531" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1192 531 L1182 536 L1182 526 Z" fill="#9FB0C8"/>
+<rect x="1198" y="236" width="338" height="590" rx="12" fill="#16263D" stroke="#2A3D5A" stroke-width="2"/>
+<circle cx="1238" cy="276" r="16" fill="#F2A93B"/>
+<text x="1238" y="282" class="s" font-size="18" font-weight="700" fill="#0F1B2D" text-anchor="middle">4</text>
+<text x="1266" y="282" class="m" font-size="14" fill="#9FB0C8" letter-spacing="2">STAGE 4</text>
+<text x="1222" y="332" class="s" font-size="24" font-weight="700" fill="#F4F1EA">Diagnose bugs</text>
+<rect x="1222" y="350" width="172.5" height="30" rx="15" fill="#9FB0C8" fill-opacity="0.14" stroke="#9FB0C8" stroke-width="1.5"/>
+<text x="1308.2" y="370.4" class="m" font-size="15" fill="#F4F1EA" text-anchor="middle">/diagnosing-bugs</text>
+<text x="88" y="410" class="s" font-size="18" fill="#F4F1EA">Layout or flow still open? Write no</text>
+<text x="88" y="435" class="s" font-size="18" fill="#F4F1EA">E2E UI tests yet.</text>
+<rect x="88" y="474" width="64" height="64" rx="8" fill="#0F1B2D" stroke="#9FB0C8" stroke-width="1.5" stroke-opacity="0.6"/>
+<text x="120" y="514" class="s" font-size="22" font-weight="700" fill="#9FB0C8" text-anchor="middle">A</text>
+<rect x="162" y="474" width="64" height="64" rx="8" fill="#F2A93B" fill-opacity="0.18" stroke="#F2A93B" stroke-width="2"/>
+<text x="194" y="514" class="s" font-size="22" font-weight="700" fill="#F2A93B" text-anchor="middle">B</text>
+<rect x="236" y="474" width="64" height="64" rx="8" fill="#0F1B2D" stroke="#9FB0C8" stroke-width="1.5" stroke-opacity="0.6"/>
+<text x="268" y="514" class="s" font-size="22" font-weight="700" fill="#9FB0C8" text-anchor="middle">C</text>
+<text x="88" y="566" class="m" font-size="14" fill="#9FB0C8">?variant=b · mock state</text>
+<text x="88" y="604" class="s" font-size="16" fill="#9FB0C8">Throwaway variants against mock</text>
+<text x="88" y="626" class="s" font-size="16" fill="#9FB0C8">state, switched by URL param or a</text>
+<text x="88" y="648" class="s" font-size="16" fill="#9FB0C8">floating bar.</text>
+<circle cx="110" cy="760" r="20" fill="#16263D" stroke="#F2A93B" stroke-width="2.5"/>
+<circle cx="110" cy="755.3" r="5.3" fill="none" stroke="#F2A93B" stroke-width="2.5"/>
+<path d="M100 771.8 C100 763.5 120 763.5 120 771.8" fill="none" stroke="#F2A93B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="142" y="754" class="s" font-size="16" font-weight="700" fill="#F2A93B">Human lead picks one.</text>
+<text x="142" y="776" class="s" font-size="16" fill="#F2A93B">Then the design locks.</text>
+<text x="466" y="410" class="s" font-size="16" fill="#F4F1EA">Test what users see at the DOM or</text>
+<text x="466" y="432" class="s" font-size="16" fill="#F4F1EA">view seam. Mock only the network or</text>
+<text x="466" y="454" class="s" font-size="16" fill="#F4F1EA">core boundary.</text>
+<circle cx="478" cy="488" r="11" fill="#68D391"/>
+<text x="478" y="493" class="s" font-size="13" font-weight="700" fill="#0F1B2D" text-anchor="middle">1</text>
+<text x="498" y="493" class="s" font-size="17" font-weight="700" fill="#F4F1EA">Flows</text>
+<text x="498" y="514" class="s" font-size="15" fill="#9FB0C8">loading, success, error + retry</text>
+<circle cx="478" cy="546" r="11" fill="#68D391"/>
+<text x="478" y="551" class="s" font-size="13" font-weight="700" fill="#0F1B2D" text-anchor="middle">2</text>
+<text x="498" y="551" class="s" font-size="17" font-weight="700" fill="#F4F1EA">Forms</text>
+<text x="498" y="572" class="s" font-size="15" fill="#9FB0C8">inline errors, typed payload</text>
+<circle cx="478" cy="604" r="11" fill="#68D391"/>
+<text x="478" y="609" class="s" font-size="13" font-weight="700" fill="#0F1B2D" text-anchor="middle">3</text>
+<text x="498" y="609" class="s" font-size="17" font-weight="700" fill="#F4F1EA">Keyboard + a11y</text>
+<text x="498" y="630" class="s" font-size="15" fill="#9FB0C8">Tab order, Escape closes</text>
+<circle cx="478" cy="662" r="11" fill="#68D391"/>
+<text x="478" y="667" class="s" font-size="13" font-weight="700" fill="#0F1B2D" text-anchor="middle">4</text>
+<text x="498" y="667" class="s" font-size="17" font-weight="700" fill="#F4F1EA">Viewports</text>
+<text x="498" y="688" class="s" font-size="15" fill="#9FB0C8">mobile, tablet, desktop</text>
+<text x="466" y="744" class="m" font-size="15" fill="#68D391">getByRole, getByLabelText</text>
+<text x="466" y="768" class="s" font-size="15" fill="#9FB0C8">never CSS classes or test IDs</text>
+<text x="844" y="410" class="s" font-size="16" fill="#F4F1EA">Render 3 to 5 critical states off-screen</text>
+<text x="844" y="432" class="s" font-size="16" fill="#F4F1EA">from shared replay or mock state.</text>
+<rect x="844" y="474" width="52" height="66" rx="6" fill="#0F1B2D" stroke="#B794F4" stroke-width="1.5"/>
+<rect x="852" y="484" width="36" height="6" rx="3" fill="#B794F4" fill-opacity="0.5"/>
+<rect x="852" y="496" width="24" height="6" rx="3" fill="#B794F4" fill-opacity="0.35"/>
+<rect x="852" y="510" width="36" height="20" rx="3" fill="#B794F4" fill-opacity="0.25"/>
+<rect x="906" y="474" width="52" height="66" rx="6" fill="#0F1B2D" stroke="#B794F4" stroke-width="1.5"/>
+<rect x="914" y="484" width="36" height="6" rx="3" fill="#B794F4" fill-opacity="0.5"/>
+<rect x="914" y="496" width="24" height="6" rx="3" fill="#B794F4" fill-opacity="0.35"/>
+<rect x="914" y="510" width="36" height="20" rx="3" fill="#B794F4" fill-opacity="0.25"/>
+<rect x="968" y="474" width="52" height="66" rx="6" fill="#0F1B2D" stroke="#B794F4" stroke-width="1.5"/>
+<rect x="976" y="484" width="36" height="6" rx="3" fill="#B794F4" fill-opacity="0.5"/>
+<rect x="976" y="496" width="24" height="6" rx="3" fill="#B794F4" fill-opacity="0.35"/>
+<rect x="976" y="510" width="36" height="20" rx="3" fill="#B794F4" fill-opacity="0.25"/>
+<path d="M1034 507 L1057 507" fill="none" stroke="#9FB0C8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1064 507 L1054 512 L1054 502 Z" fill="#9FB0C8"/>
+<rect x="1070" y="474" width="64" height="66" rx="6" fill="#68D391" fill-opacity="0.12" stroke="#68D391" stroke-width="1.5"/>
+<text x="1102" y="502" class="m" font-size="14" fill="#F4F1EA" text-anchor="middle">diff</text>
+<circle cx="1102" cy="522" r="9" fill="#68D391"/>
+<path d="M1098.1 522.3 L1101 525.2 L1106.2 518.8" fill="none" stroke="#0F1B2D" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="844" y="580" class="s" font-size="16" fill="#F4F1EA">Diff against committed baseline PNGs</text>
+<text x="844" y="602" class="s" font-size="16" fill="#F4F1EA">with a small perceptual tolerance.</text>
+<text x="844" y="650" class="s" font-size="16" fill="#9FB0C8">Update baselines only when the design</text>
+<text x="844" y="672" class="s" font-size="16" fill="#9FB0C8">changes on purpose.</text>
+<text x="844" y="744" class="s" font-size="16" fill="#68D391">Replaces 10-minute emulator checks.</text>
+<text x="1222" y="410" class="s" font-size="16" fill="#F4F1EA">When a UI or parity bug is reported:</text>
+<circle cx="1234" cy="450" r="11" fill="#F2A93B"/>
+<text x="1234" y="455" class="s" font-size="13" font-weight="700" fill="#0F1B2D" text-anchor="middle">1</text>
+<text x="1254" y="456" class="s" font-size="17" fill="#F4F1EA">Classify the layer</text>
+<circle cx="1234" cy="500" r="11" fill="#F2A93B"/>
+<text x="1234" y="505" class="s" font-size="13" font-weight="700" fill="#0F1B2D" text-anchor="middle">2</text>
+<text x="1254" y="506" class="s" font-size="17" fill="#F4F1EA">Go red at the seam</text>
+<circle cx="1234" cy="550" r="11" fill="#F2A93B"/>
+<text x="1234" y="555" class="s" font-size="13" font-weight="700" fill="#0F1B2D" text-anchor="middle">3</text>
+<text x="1254" y="556" class="s" font-size="17" fill="#F4F1EA">Hypothesize and instrument</text>
+<circle cx="1234" cy="600" r="11" fill="#F2A93B"/>
+<text x="1234" y="605" class="s" font-size="13" font-weight="700" fill="#0F1B2D" text-anchor="middle">4</text>
+<text x="1254" y="606" class="s" font-size="17" fill="#F4F1EA">Fix once at the right layer</text>
+<circle cx="1234" cy="650" r="11" fill="#F2A93B"/>
+<text x="1234" y="655" class="s" font-size="13" font-weight="700" fill="#0F1B2D" text-anchor="middle">5</text>
+<text x="1254" y="656" class="s" font-size="17" fill="#F4F1EA">Keep the regression test</text>
+<text x="1222" y="744" class="s" font-size="16" fill="#9FB0C8">Logic bugs get fixed in core/, never in</text>
+<text x="1222" y="766" class="s" font-size="16" fill="#9FB0C8">one shell. Full flow: Fig 07.</text>
+</svg>

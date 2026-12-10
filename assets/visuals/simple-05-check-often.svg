@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="t105 d105">
+<title id="t105">Check work constantly, in small fast steps</title>
+<desc id="d105">Staircase of four checks: quick checks in seconds after every change, bigger checks less often, and the full check only before release.</desc>
+<defs>
+<pattern id="grid105" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#1A2A42" stroke-width="1"/></pattern>
+<style>.s{font-family:Inter,"Helvetica Neue",Arial,sans-serif}.m{font-family:"JetBrains Mono",Menlo,monospace}</style>
+</defs>
+<rect width="1600" height="900" fill="#0F1B2D"/>
+<rect width="1600" height="900" fill="url(#grid105)"/>
+<text x="64" y="90" class="m" font-size="16" fill="#F2A93B" letter-spacing="2">DOSSIER · 05</text>
+<text x="64" y="146" class="s" font-size="44" font-weight="700" fill="#F4F1EA">Check work constantly, in small fast steps</text>
+<text x="64" y="184" class="s" font-size="22" fill="#9FB0C8">Tiny checks run all the time. Big, slow checks run rarely. The full check waits for release day.</text>
+<line x1="64" y1="212" x2="1536" y2="212" stroke="#2A3D5A" stroke-width="1" stroke-linecap="round"/>
+<text x="1536" y="870" class="s" font-size="14" fill="#5E7391" text-anchor="end">engineering-agent-dossier · github.com/carter-hanford</text>
+<rect x="64" y="530" width="344" height="110" rx="14" fill="#68D391" fill-opacity="0.36" stroke="#68D391" stroke-width="2"/>
+<text x="236" y="596" class="s" font-size="34" font-weight="700" fill="#F4F1EA" text-anchor="middle">seconds</text>
+<text x="68" y="512" class="s" font-size="26" font-weight="700" fill="#F4F1EA">Quick check</text>
+<text x="68" y="680" class="s" font-size="19" fill="#F4F1EA">After every change</text>
+<circle cx="76" cy="714" r="8" fill="#68D391" fill-opacity="0.85"/>
+<circle cx="103" cy="714" r="8" fill="#68D391" fill-opacity="0.85"/>
+<circle cx="130" cy="714" r="8" fill="#68D391" fill-opacity="0.85"/>
+<circle cx="157" cy="714" r="8" fill="#68D391" fill-opacity="0.85"/>
+<circle cx="184" cy="714" r="8" fill="#68D391" fill-opacity="0.85"/>
+<circle cx="211" cy="714" r="8" fill="#68D391" fill-opacity="0.85"/>
+<circle cx="238" cy="714" r="8" fill="#68D391" fill-opacity="0.85"/>
+<circle cx="265" cy="714" r="8" fill="#68D391" fill-opacity="0.85"/>
+<circle cx="292" cy="714" r="8" fill="#68D391" fill-opacity="0.85"/>
+<circle cx="319" cy="714" r="8" fill="#68D391" fill-opacity="0.85"/>
+<circle cx="346" cy="714" r="8" fill="#68D391" fill-opacity="0.85"/>
+<circle cx="373" cy="714" r="8" fill="#68D391" fill-opacity="0.85"/>
+<rect x="440" y="450" width="344" height="190" rx="14" fill="#68D391" fill-opacity="0.24" stroke="#68D391" stroke-width="2"/>
+<text x="612" y="516" class="s" font-size="34" font-weight="700" fill="#F4F1EA" text-anchor="middle">under 1 min</text>
+<text x="444" y="432" class="s" font-size="26" font-weight="700" fill="#F4F1EA">Bigger check</text>
+<text x="444" y="680" class="s" font-size="19" fill="#F4F1EA">When shared logic changes</text>
+<circle cx="452" cy="714" r="8" fill="#68D391" fill-opacity="0.85"/>
+<circle cx="479" cy="714" r="8" fill="#68D391" fill-opacity="0.85"/>
+<circle cx="506" cy="714" r="8" fill="#68D391" fill-opacity="0.85"/>
+<circle cx="533" cy="714" r="8" fill="#68D391" fill-opacity="0.85"/>
+<circle cx="560" cy="714" r="8" fill="#68D391" fill-opacity="0.85"/>
+<circle cx="587" cy="714" r="8" fill="#68D391" fill-opacity="0.85"/>
+<rect x="816" y="370" width="344" height="270" rx="14" fill="#68D391" fill-opacity="0.15" stroke="#68D391" stroke-width="2"/>
+<text x="988" y="436" class="s" font-size="34" font-weight="700" fill="#F4F1EA" text-anchor="middle">2 to 5 min</text>
+<text x="820" y="352" class="s" font-size="26" font-weight="700" fill="#F4F1EA">Screen check</text>
+<text x="820" y="680" class="s" font-size="19" fill="#F4F1EA">When the look changes</text>
+<circle cx="828" cy="714" r="8" fill="#68D391" fill-opacity="0.85"/>
+<circle cx="855" cy="714" r="8" fill="#68D391" fill-opacity="0.85"/>
+<circle cx="882" cy="714" r="8" fill="#68D391" fill-opacity="0.85"/>
+<rect x="1192" y="290" width="344" height="350" rx="14" fill="#68D391" fill-opacity="0.08" stroke="#68D391" stroke-width="2"/>
+<text x="1364" y="356" class="s" font-size="34" font-weight="700" fill="#F4F1EA" text-anchor="middle">release only</text>
+<text x="1196" y="272" class="s" font-size="26" font-weight="700" fill="#F4F1EA">Full check</text>
+<text x="1196" y="680" class="s" font-size="19" fill="#F4F1EA">Before anything ships</text>
+<circle cx="1204" cy="714" r="8" fill="#68D391" fill-opacity="0.85"/>
+<text x="64" y="752" class="s" font-size="16" fill="#9FB0C8">Each dot is one run. Quick checks run the most.</text>
+<rect x="64" y="778" width="1472" height="58" rx="12" fill="#F2A93B" fill-opacity="0.08" stroke="#F2A93B" stroke-width="1.5" stroke-opacity="0.6"/>
+<text x="90" y="815" class="s" font-size="21" font-weight="700" fill="#F2A93B">In plain terms:</text>
+<text x="248.5" y="815" class="s" font-size="21" fill="#F4F1EA">problems get caught in seconds, not days.</text>
+</svg>

@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="t7 d7">
+<title id="t7">Fix the bug once, in the right layer</title>
+<desc id="d7">Five-step bug-fix parity flow, then a comparison: fixing in core fixes devices A, B and C; patching one shell fixes only device A.</desc>
+<defs>
+<pattern id="grid7" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#1A2A42" stroke-width="1"/></pattern>
+<style>.s{font-family:Inter,"Helvetica Neue",Arial,sans-serif}.m{font-family:"JetBrains Mono",Menlo,monospace}</style>
+</defs>
+<rect width="1600" height="900" fill="#0F1B2D"/>
+<rect width="1600" height="900" fill="url(#grid7)"/>
+<text x="64" y="90" class="m" font-size="16" fill="#F2A93B" letter-spacing="2">DOSSIER · FIG 07</text>
+<text x="64" y="146" class="s" font-size="44" font-weight="700" fill="#F4F1EA">Fix the bug once, in the right layer</text>
+<text x="64" y="184" class="s" font-size="22" fill="#9FB0C8">When a bug is in the logic, fix it once in core/ and every device gets the fix, not just the one that reported it.</text>
+<line x1="64" y1="212" x2="1536" y2="212" stroke="#2A3D5A" stroke-width="1" stroke-linecap="round"/>
+<text x="1536" y="870" class="s" font-size="14" fill="#5E7391" text-anchor="end">engineering-agent-dossier · github.com/carter-hanford</text>
+<text x="64" y="870" class="s" font-size="14" fill="#5E7391">Source: ENGINEERING-AGENT-DOSSIER.md § 5, Stage 4</text>
+<rect x="64" y="236" width="272" height="172" rx="12" fill="#16263D" stroke="#2A3D5A" stroke-width="2"/>
+<circle cx="102" cy="274" r="16" fill="#F2A93B"/>
+<text x="102" y="280" class="s" font-size="18" font-weight="700" fill="#0F1B2D" text-anchor="middle">1</text>
+<text x="86" y="326" class="s" font-size="20" font-weight="700" fill="#F4F1EA">Classify the layer</text>
+<text x="86" y="354" class="s" font-size="16" fill="#9FB0C8">Core logic and state, or shell</text>
+<text x="86" y="376" class="s" font-size="16" fill="#9FB0C8">rendering and input?</text>
+<path d="M340 322 L353 322" fill="none" stroke="#9FB0C8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M360 322 L350 327 L350 317 Z" fill="#9FB0C8"/>
+<rect x="364" y="236" width="272" height="172" rx="12" fill="#16263D" stroke="#2A3D5A" stroke-width="2"/>
+<circle cx="402" cy="274" r="16" fill="#F2A93B"/>
+<text x="402" y="280" class="s" font-size="18" font-weight="700" fill="#0F1B2D" text-anchor="middle">2</text>
+<text x="386" y="326" class="s" font-size="20" font-weight="700" fill="#F4F1EA">Go red at the seam</text>
+<text x="386" y="354" class="s" font-size="16" fill="#9FB0C8">Failing test first: core/ for logic,</text>
+<text x="386" y="376" class="s" font-size="16" fill="#9FB0C8">the UI seam for rendering.</text>
+<path d="M640 322 L653 322" fill="none" stroke="#9FB0C8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M660 322 L650 327 L650 317 Z" fill="#9FB0C8"/>
+<rect x="664" y="236" width="272" height="172" rx="12" fill="#16263D" stroke="#2A3D5A" stroke-width="2"/>
+<circle cx="702" cy="274" r="16" fill="#F2A93B"/>
+<text x="702" y="280" class="s" font-size="18" font-weight="700" fill="#0F1B2D" text-anchor="middle">3</text>
+<text x="686" y="326" class="s" font-size="20" font-weight="700" fill="#F4F1EA">Hypothesize, instrument</text>
+<text x="686" y="354" class="s" font-size="16" fill="#9FB0C8">Smallest repro. No</text>
+<text x="686" y="376" class="s" font-size="16" fill="#9FB0C8">guess-and-patch across files.</text>
+<path d="M940 322 L953 322" fill="none" stroke="#9FB0C8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M960 322 L950 327 L950 317 Z" fill="#9FB0C8"/>
+<rect x="964" y="236" width="272" height="172" rx="12" fill="#16263D" stroke="#7AA2F7" stroke-width="2.5"/>
+<circle cx="1002" cy="274" r="16" fill="#F2A93B"/>
+<text x="1002" y="280" class="s" font-size="18" font-weight="700" fill="#0F1B2D" text-anchor="middle">4</text>
+<text x="986" y="326" class="s" font-size="20" font-weight="700" fill="#F4F1EA">Fix once, right layer</text>
+<text x="986" y="354" class="s" font-size="16" fill="#9FB0C8">Logic bugs get fixed in core/,</text>
+<text x="986" y="376" class="s" font-size="16" fill="#9FB0C8">never in one shell.</text>
+<path d="M1240 322 L1253 322" fill="none" stroke="#9FB0C8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1260 322 L1250 327 L1250 317 Z" fill="#9FB0C8"/>
+<rect x="1264" y="236" width="272" height="172" rx="12" fill="#16263D" stroke="#2A3D5A" stroke-width="2"/>
+<circle cx="1302" cy="274" r="16" fill="#F2A93B"/>
+<text x="1302" y="280" class="s" font-size="18" font-weight="700" fill="#0F1B2D" text-anchor="middle">5</text>
+<text x="1286" y="326" class="s" font-size="20" font-weight="700" fill="#F4F1EA">Keep the regression test</text>
+<text x="1286" y="354" class="s" font-size="16" fill="#9FB0C8">The minimal test stays in Tier</text>
+<text x="1286" y="376" class="s" font-size="16" fill="#9FB0C8">1, 2 or 3.</text>
+<rect x="64" y="440" width="726" height="390" rx="12" fill="#16263D" stroke="#68D391" stroke-width="2" stroke-opacity="0.7"/>
+<circle cx="100" cy="482" r="14" fill="#68D391"/>
+<path d="M94 482.5 L98.5 487 L106.5 477" fill="none" stroke="#0F1B2D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="126" y="489" class="s" font-size="22" font-weight="700" fill="#F4F1EA">Do: fix it once in core/</text>
+<rect x="297" y="514" width="260" height="34" rx="17" fill="#F2A93B" fill-opacity="0.14" stroke="#F2A93B" stroke-width="1.5"/>
+<text x="427" y="536.8" class="s" font-size="16" fill="#F4F1EA" text-anchor="middle">Bug reported on Device A</text>
+<path d="M427 550 L427 575" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M427 584 L421 572 L433 572 Z" fill="#9FB0C8"/>
+<rect x="227" y="586" width="400" height="56" rx="10" fill="#7AA2F7" fill-opacity="0.14" stroke="#7AA2F7" stroke-width="2"/>
+<text x="427" y="621" class="s" font-size="18" font-weight="700" fill="#F4F1EA" text-anchor="middle">core/   fix + failing test now green</text>
+<path d="M427 642 L427 660 L207 660 L207 675" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M207 684 L201 672 L213 672 Z" fill="#9FB0C8"/>
+<path d="M427 642 L427 675" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M427 684 L421 672 L433 672 Z" fill="#9FB0C8"/>
+<path d="M427 642 L427 660 L647 660 L647 675" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M647 684 L641 672 L653 672 Z" fill="#9FB0C8"/>
+<rect x="127" y="686" width="160" height="44" rx="10" fill="#B794F4" fill-opacity="0.12" stroke="#B794F4" stroke-width="2"/>
+<text x="207" y="714" class="m" font-size="17" font-weight="700" fill="#B794F4" text-anchor="middle">web/</text>
+<circle cx="167" cy="760" r="12" fill="#68D391"/>
+<path d="M161.9 760.4 L165.7 764.3 L172.6 755.7" fill="none" stroke="#0F1B2D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="187" y="766" class="s" font-size="17" fill="#F4F1EA">Device A</text>
+<rect x="347" y="686" width="160" height="44" rx="10" fill="#B794F4" fill-opacity="0.12" stroke="#B794F4" stroke-width="2"/>
+<text x="427" y="714" class="m" font-size="17" font-weight="700" fill="#B794F4" text-anchor="middle">desktop/</text>
+<circle cx="387" cy="760" r="12" fill="#68D391"/>
+<path d="M381.9 760.4 L385.7 764.3 L392.6 755.7" fill="none" stroke="#0F1B2D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="407" y="766" class="s" font-size="17" fill="#F4F1EA">Device B</text>
+<rect x="567" y="686" width="160" height="44" rx="10" fill="#B794F4" fill-opacity="0.12" stroke="#B794F4" stroke-width="2"/>
+<text x="647" y="714" class="m" font-size="17" font-weight="700" fill="#B794F4" text-anchor="middle">mobile/</text>
+<circle cx="607" cy="760" r="12" fill="#68D391"/>
+<path d="M601.9 760.4 L605.7 764.3 L612.6 755.7" fill="none" stroke="#0F1B2D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="627" y="766" class="s" font-size="17" fill="#F4F1EA">Device C</text>
+<text x="427" y="806" class="s" font-size="16" fill="#9FB0C8" text-anchor="middle">Every device is fixed, and the test guards all targets.</text>
+<rect x="810" y="440" width="726" height="390" rx="12" fill="#16263D" stroke="#F56565" stroke-width="2" stroke-opacity="0.7"/>
+<circle cx="846" cy="482" r="14" fill="#F56565"/>
+<path d="M841 477 L851 487 M851 477 L841 487" fill="none" stroke="#0F1B2D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="872" y="489" class="s" font-size="22" font-weight="700" fill="#F4F1EA">Don't: patch one shell</text>
+<rect x="1043" y="514" width="260" height="34" rx="17" fill="#F2A93B" fill-opacity="0.14" stroke="#F2A93B" stroke-width="1.5"/>
+<text x="1173" y="536.8" class="s" font-size="16" fill="#F4F1EA" text-anchor="middle">Bug reported on Device A</text>
+<rect x="1053" y="586" width="320" height="56" rx="10" fill="none" stroke="#9FB0C8" stroke-width="1.5" stroke-opacity="0.6" stroke-dasharray="6 5"/>
+<text x="1213" y="621" class="s" font-size="18" fill="#9FB0C8" text-anchor="middle">core/   logic bug still here</text>
+<path d="M1043 531 L953 531 L953 675" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M953 684 L947 672 L959 672 Z" fill="#9FB0C8"/>
+<rect x="873" y="686" width="160" height="44" rx="10" fill="#B794F4" fill-opacity="0.12" stroke="#F56565" stroke-width="2"/>
+<text x="953" y="714" class="m" font-size="17" font-weight="700" fill="#B794F4" text-anchor="middle">web/</text>
+<circle cx="913" cy="760" r="12" fill="#68D391"/>
+<path d="M907.9 760.4 L911.7 764.3 L918.6 755.7" fill="none" stroke="#0F1B2D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="933" y="766" class="s" font-size="17" fill="#F4F1EA">Device A</text>
+<rect x="1093" y="686" width="160" height="44" rx="10" fill="#B794F4" fill-opacity="0.12" stroke="#B794F4" stroke-width="2"/>
+<text x="1173" y="714" class="m" font-size="17" font-weight="700" fill="#B794F4" text-anchor="middle">desktop/</text>
+<circle cx="1133" cy="760" r="12" fill="#F56565"/>
+<path d="M1128.7 755.7 L1137.3 764.3 M1137.3 755.7 L1128.7 764.3" fill="none" stroke="#0F1B2D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1153" y="766" class="s" font-size="17" fill="#F4F1EA">Device B</text>
+<rect x="1313" y="686" width="160" height="44" rx="10" fill="#B794F4" fill-opacity="0.12" stroke="#B794F4" stroke-width="2"/>
+<text x="1393" y="714" class="m" font-size="17" font-weight="700" fill="#B794F4" text-anchor="middle">mobile/</text>
+<circle cx="1353" cy="760" r="12" fill="#F56565"/>
+<path d="M1348.7 755.7 L1357.3 764.3 M1357.3 755.7 L1348.7 764.3" fill="none" stroke="#0F1B2D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1373" y="766" class="s" font-size="17" fill="#F4F1EA">Device C</text>
+<text x="965" y="664" class="s" font-size="14" fill="#F56565">patched here</text>
+<text x="1173" y="806" class="s" font-size="16" fill="#9FB0C8" text-anchor="middle">Device A passes. B and C keep the bug, and the shells drift apart.</text>
+</svg>

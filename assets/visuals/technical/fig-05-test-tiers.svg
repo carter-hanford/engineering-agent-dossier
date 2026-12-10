@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" role="img" aria-labelledby="t5 d5">
+<title id="t5">Four test tiers, each with a time budget</title>
+<desc id="d5">Test pyramid: Tier 1 fast core under 30 seconds on every edit, Tier 2 replay and golden under 60 seconds, Tier 3 UI and shell smoke in 2 to 5 minutes, Tier 4 full suite only in CI or release. Plus hard rules, testing at seams, and the vertical slice loop.</desc>
+<defs>
+<pattern id="grid5" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#1A2A42" stroke-width="1"/></pattern>
+<style>.s{font-family:Inter,"Helvetica Neue",Arial,sans-serif}.m{font-family:"JetBrains Mono",Menlo,monospace}</style>
+</defs>
+<rect width="1600" height="1200" fill="#0F1B2D"/>
+<rect width="1600" height="1200" fill="url(#grid5)"/>
+<text x="64" y="90" class="m" font-size="16" fill="#F2A93B" letter-spacing="2">DOSSIER · FIG 05</text>
+<text x="64" y="146" class="s" font-size="44" font-weight="700" fill="#F4F1EA">Four test tiers, each with a time budget</text>
+<text x="64" y="184" class="s" font-size="22" fill="#9FB0C8">Fast checks run on every edit. Slow, full runs happen only in CI or at release.</text>
+<line x1="64" y1="212" x2="1536" y2="212" stroke="#2A3D5A" stroke-width="1" stroke-linecap="round"/>
+<text x="1536" y="1170" class="s" font-size="14" fill="#5E7391" text-anchor="end">engineering-agent-dossier · github.com/carter-hanford</text>
+<text x="64" y="1170" class="s" font-size="14" fill="#5E7391">Source: ENGINEERING-AGENT-DOSSIER.md § 4</text>
+<path d="M96 712 L96 251" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M96 240 L103 254 L89 254 Z" fill="#9FB0C8"/>
+<text x="82" y="476" class="m" font-size="14" font-weight="700" fill="#9FB0C8" text-anchor="middle" letter-spacing="2" transform="rotate(-90 82 476)">SLOWER AND RARER</text>
+<rect x="315" y="236" width="210" height="110" rx="12" fill="#68D391" fill-opacity="0.08" stroke="#68D391" stroke-width="2"/>
+<text x="420" y="276" class="m" font-size="14" fill="#F4F1EA" text-anchor="middle" letter-spacing="2">TIER 4</text>
+<text x="420" y="316" class="s" font-size="28" font-weight="700" fill="#F4F1EA" text-anchor="middle">CI / release</text>
+<line x1="537" y1="291" x2="726" y2="291" stroke="#2A3D5A" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 6"/>
+<text x="744" y="270" class="s" font-size="22" font-weight="700" fill="#F4F1EA">Full / release gate</text>
+<text x="744" y="296" class="s" font-size="16" fill="#9FB0C8">Complete suite + visual draw goldens across all targets</text>
+<text x="744" y="328" class="s" font-size="14" fill="#9FB0C8">Runs on:</text>
+<rect x="810" y="310" width="224.4" height="28" rx="14" fill="#9FB0C8" fill-opacity="0.1" stroke="#9FB0C8" stroke-width="1.5"/>
+<text x="922.2" y="329" class="s" font-size="14" fill="#F4F1EA" text-anchor="middle">pre-merge, release, install only</text>
+<rect x="260" y="360" width="320" height="110" rx="12" fill="#68D391" fill-opacity="0.15" stroke="#68D391" stroke-width="2"/>
+<text x="420" y="400" class="m" font-size="14" fill="#F4F1EA" text-anchor="middle" letter-spacing="2">TIER 3</text>
+<text x="420" y="440" class="s" font-size="28" font-weight="700" fill="#F4F1EA" text-anchor="middle">2 to 5 min</text>
+<line x1="592" y1="415" x2="726" y2="415" stroke="#2A3D5A" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 6"/>
+<text x="744" y="394" class="s" font-size="22" font-weight="700" fill="#F4F1EA">UI and shell smoke</text>
+<text x="744" y="420" class="s" font-size="16" fill="#9FB0C8">Seam-based UI component tests + thin platform smoke</text>
+<text x="744" y="452" class="s" font-size="14" fill="#9FB0C8">Runs on:</text>
+<rect x="810" y="434" width="208.5" height="28" rx="14" fill="#9FB0C8" fill-opacity="0.1" stroke="#9FB0C8" stroke-width="1.5"/>
+<text x="914.2" y="453" class="s" font-size="14" fill="#F4F1EA" text-anchor="middle">UI or platform shell changes</text>
+<rect x="205" y="484" width="430" height="110" rx="12" fill="#68D391" fill-opacity="0.24" stroke="#68D391" stroke-width="2"/>
+<text x="420" y="524" class="m" font-size="14" fill="#F4F1EA" text-anchor="middle" letter-spacing="2">TIER 2</text>
+<text x="420" y="564" class="s" font-size="28" font-weight="700" fill="#F4F1EA" text-anchor="middle">&lt; 60 s</text>
+<line x1="647" y1="539" x2="726" y2="539" stroke="#2A3D5A" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 6"/>
+<text x="744" y="518" class="s" font-size="22" font-weight="700" fill="#F4F1EA">Replay / golden</text>
+<text x="744" y="544" class="s" font-size="16" fill="#9FB0C8">Deterministic scripted scenarios that hash state over time</text>
+<text x="744" y="576" class="s" font-size="14" fill="#9FB0C8">Runs on:</text>
+<rect x="810" y="558" width="215.9" height="28" rx="14" fill="#9FB0C8" fill-opacity="0.1" stroke="#9FB0C8" stroke-width="1.5"/>
+<text x="917.9" y="577" class="s" font-size="14" fill="#F4F1EA" text-anchor="middle">shared core or state changes</text>
+<rect x="150" y="608" width="540" height="110" rx="12" fill="#68D391" fill-opacity="0.36" stroke="#68D391" stroke-width="2"/>
+<text x="420" y="648" class="m" font-size="14" fill="#F4F1EA" text-anchor="middle" letter-spacing="2">TIER 1</text>
+<text x="420" y="688" class="s" font-size="28" font-weight="700" fill="#F4F1EA" text-anchor="middle">&lt; 30 s</text>
+<line x1="702" y1="663" x2="726" y2="663" stroke="#2A3D5A" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 6"/>
+<text x="744" y="642" class="s" font-size="22" font-weight="700" fill="#F4F1EA">Fast core</text>
+<text x="744" y="668" class="s" font-size="16" fill="#9FB0C8">Headless unit and contract tests for changed seams</text>
+<text x="744" y="700" class="s" font-size="14" fill="#9FB0C8">Runs on:</text>
+<rect x="810" y="682" width="167.9" height="28" rx="14" fill="#9FB0C8" fill-opacity="0.1" stroke="#9FB0C8" stroke-width="1.5"/>
+<text x="893.9" y="701" class="s" font-size="14" fill="#F4F1EA" text-anchor="middle">every edit, during /tdd</text>
+<text x="420" y="760" class="s" font-size="16" fill="#9FB0C8" text-anchor="middle">Most runs happen down here: fast and often</text>
+<rect x="64" y="800" width="470" height="330" rx="12" fill="#16263D" stroke="#2A3D5A" stroke-width="2"/>
+<text x="88" y="842" class="s" font-size="22" font-weight="700" fill="#F4F1EA">Hard rules</text>
+<circle cx="100" cy="880" r="11" fill="#F56565"/>
+<path d="M96.1 876.1 L103.9 883.9 M103.9 876.1 L96.1 883.9" fill="none" stroke="#0F1B2D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="122" y="886" class="s" font-size="18" font-weight="700" fill="#F4F1EA">No Tier 4 during iteration</text>
+<text x="122" y="910" class="s" font-size="16" fill="#9FB0C8">Never run --full while iterating. Map changes to</text>
+<text x="122" y="931" class="s" font-size="16" fill="#9FB0C8">affected seams.</text>
+<circle cx="100" cy="965" r="11" fill="#F56565"/>
+<path d="M96.1 961.1 L103.9 968.9 M103.9 961.1 L96.1 968.9" fill="none" stroke="#0F1B2D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="122" y="971" class="s" font-size="18" font-weight="700" fill="#F4F1EA">No real sleeps</text>
+<text x="122" y="995" class="s" font-size="16" fill="#9FB0C8">Animations, timers and polling use injected clocks.</text>
+<circle cx="100" cy="1029" r="11" fill="#F56565"/>
+<path d="M96.1 1025.1 L103.9 1032.9 M103.9 1025.1 L96.1 1032.9" fill="none" stroke="#0F1B2D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="122" y="1035" class="s" font-size="18" font-weight="700" fill="#F4F1EA">No default media dumps</text>
+<text x="122" y="1059" class="s" font-size="16" fill="#9FB0C8">No MP4s or big PNGs unless run with --stills or</text>
+<text x="122" y="1080" class="s" font-size="16" fill="#9FB0C8">--films.</text>
+<rect x="565" y="800" width="470" height="330" rx="12" fill="#16263D" stroke="#2A3D5A" stroke-width="2"/>
+<text x="589" y="842" class="s" font-size="22" font-weight="700" fill="#F4F1EA">Test at seams, not internals</text>
+<rect x="589" y="884" width="72" height="34" rx="17" fill="#68D391" fill-opacity="0.14" stroke="#68D391" stroke-width="1.5"/>
+<text x="625" y="906.8" class="m" font-size="16" fill="#F4F1EA" text-anchor="middle">test</text>
+<path d="M665 901 L706 901" fill="none" stroke="#68D391" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M715 901 L703 907 L703 895 Z" fill="#68D391"/>
+<rect x="717" y="864" width="290" height="76" rx="10" fill="#7AA2F7" fill-opacity="0.08" stroke="#7AA2F7" stroke-width="1.5"/>
+<rect x="717" y="864" width="8" height="76" rx="3" fill="#68D391"/>
+<text x="737" y="884" class="s" font-size="14" fill="#68D391">public API (the seam)</text>
+<rect x="741" y="896" width="74" height="32" rx="6" fill="none" stroke="#9FB0C8" stroke-width="1.2" stroke-opacity="0.6" stroke-dasharray="4 4"/>
+<text x="778" y="917" class="s" font-size="12" fill="#9FB0C8" text-anchor="middle">internal</text>
+<rect x="827" y="896" width="74" height="32" rx="6" fill="none" stroke="#9FB0C8" stroke-width="1.2" stroke-opacity="0.6" stroke-dasharray="4 4"/>
+<text x="864" y="917" class="s" font-size="12" fill="#9FB0C8" text-anchor="middle">internal</text>
+<rect x="913" y="896" width="74" height="32" rx="6" fill="none" stroke="#9FB0C8" stroke-width="1.2" stroke-opacity="0.6" stroke-dasharray="4 4"/>
+<text x="950" y="917" class="s" font-size="12" fill="#9FB0C8" text-anchor="middle">internal</text>
+<text x="589" y="980" class="s" font-size="16" fill="#F4F1EA">A seam is a module's public boundary. Tests watch</text>
+<text x="589" y="1002" class="s" font-size="16" fill="#F4F1EA">behavior there, so they survive refactors.</text>
+<text x="589" y="1046" class="s" font-size="16" fill="#9FB0C8">No mocked internals or call-count asserts. Expected</text>
+<text x="589" y="1068" class="s" font-size="16" fill="#9FB0C8">values come from known-good literals or goldens.</text>
+<rect x="1066" y="800" width="470" height="330" rx="12" fill="#16263D" stroke="#2A3D5A" stroke-width="2"/>
+<text x="1090" y="842" class="s" font-size="22" font-weight="700" fill="#F4F1EA">Vertical slice loop</text>
+<rect x="1090" y="866" width="310" height="38" rx="19" fill="#4FD1C5" fill-opacity="0.14" stroke="#4FD1C5" stroke-width="1.5"/>
+<text x="1245" y="890.8" class="s" font-size="16" fill="#F4F1EA" text-anchor="middle">1  One seam</text>
+<path d="M1245 906 L1245 921" fill="none" stroke="#9FB0C8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1245 928 L1240 918 L1250 918 Z" fill="#9FB0C8"/>
+<rect x="1090" y="930" width="310" height="38" rx="19" fill="#68D391" fill-opacity="0.14" stroke="#68D391" stroke-width="1.5"/>
+<text x="1245" y="954.8" class="s" font-size="16" fill="#F4F1EA" text-anchor="middle">2  One failing test</text>
+<path d="M1245 970 L1245 985" fill="none" stroke="#9FB0C8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1245 992 L1240 982 L1250 982 Z" fill="#9FB0C8"/>
+<rect x="1090" y="994" width="310" height="38" rx="19" fill="#7AA2F7" fill-opacity="0.14" stroke="#7AA2F7" stroke-width="1.5"/>
+<text x="1245" y="1018.8" class="s" font-size="16" fill="#F4F1EA" text-anchor="middle">3  One minimal implementation</text>
+<path d="M1402 1013 H1438 V885 H1410" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1404 885 L1416 879 L1416 891 Z" fill="#9FB0C8"/>
+<text x="1450" y="955" class="s" font-size="16" fill="#9FB0C8">repeat</text>
+<text x="1090" y="1074" class="s" font-size="16" fill="#9FB0C8">Not 50 speculative tests up front, before any code.</text>
+</svg>

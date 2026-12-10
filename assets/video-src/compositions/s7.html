@@ -1,0 +1,75 @@
+<template>
+  <link rel="stylesheet" href="assets/dossier.css" />
+  <style>
+    #root { position: absolute; inset: 0; }
+    #s7-wrap { position: absolute; inset: 0; }
+
+  </style>
+  <div id="root" data-composition-id="s7" data-width="1920" data-height="1080">
+    <div id="s7-wrap">
+
+  <div class="hdr"><div id="s7-tag" class="tag">DOSSIER · FIG 06</div><h2 id="s7-title" class="title">Fix it once, fixed everywhere</h2><p id="s7-sub" class="sub">A bug on the phone gets fixed in the shared brain.</p></div>
+  <div id="s7-w0" class="panel" style="left:100px;top:320px;width:470px;height:250px;border-color:#B794F4"><div style="position:absolute;left:0;right:0;top:0;height:34px;border-bottom:2px solid #2A3D5A"></div><div style="position:absolute;left:16px;top:11px;width:12px;height:12px;border-radius:50%;background:#B794F4"></div><div style="position:absolute;left:36px;top:11px;width:12px;height:12px;border-radius:50%;background:#2A3D5A"></div><div data-layout-allow-overflow class="mono" style="position:absolute;left:0;right:0;bottom:-48px;text-align:center;color:#B794F4;font-size:28px">website</div></div>
+  <div id="s7-w1" class="panel" style="left:620px;top:320px;width:470px;height:250px;border-color:#B794F4"><div style="position:absolute;left:0;right:0;top:0;height:34px;border-bottom:2px solid #2A3D5A"></div><div style="position:absolute;left:16px;top:11px;width:12px;height:12px;border-radius:50%;background:#B794F4"></div><div style="position:absolute;left:36px;top:11px;width:12px;height:12px;border-radius:50%;background:#2A3D5A"></div><div data-layout-allow-overflow class="mono" style="position:absolute;left:0;right:0;bottom:-48px;text-align:center;color:#B794F4;font-size:28px">desktop</div></div>
+  <div id="s7-w2" class="panel" style="left:1180px;top:300px;width:160px;height:290px;border-color:#B794F4;border-radius:26px">
+    <div style="position:absolute;left:55px;top:12px;width:46px;height:8px;border-radius:4px;background:#2A3D5A"></div>
+    <div data-layout-allow-overflow class="mono" style="position:absolute;left:-40px;right:-40px;bottom:-56px;text-align:center;color:#B794F4;font-size:28px">phone</div></div>
+  <div id="s7-bug" class="badge bad" style="left:1236px;top:420px">&#10005;</div>
+  <svg id="s7-svg" style="position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:visible">
+    <g id="s7-up" stroke="#68D391" stroke-width="3" stroke-linecap="round" fill="none">
+      <path d="M335 750 V630"/><path d="M855 750 V630"/><path d="M1260 750 V650"/></g>
+  </svg>
+  <div id="s7-core" class="panel" style="left:100px;top:750px;width:1240px;height:190px;border-color:#7AA2F7">
+    <div class="mono" style="position:absolute;left:28px;top:20px;color:#7AA2F7;font-size:32px;font-family:Inter,Arial,sans-serif;font-weight:700">Shared brain</div>
+    <div id="s7-test" class="panel" style="left:300px;top:52px;width:600px;height:84px;background:#0F1B2D;border-color:#F56565;display:flex;align-items:center;padding-left:26px">
+      <div class="mono" style="font-size:28px;color:#F4F1EA">check: screen fits</div></div>
+    <div id="s7-tb" class="badge bad" style="left:920px;top:70px">&#10005;</div>
+    <div id="s7-tg" class="badge ok" style="left:920px;top:70px">&#10003;</div>
+  </div>
+  <div id="s7-ok0" class="badge ok" style="left:311px;top:422px">&#10003;</div>
+  <div id="s7-ok1" class="badge ok" style="left:831px;top:422px">&#10003;</div>
+  <div id="s7-ok2" class="badge ok" style="left:1236px;top:420px">&#10003;</div>
+  <div id="s7-st0" style="position:absolute;left:1500px;top:330px;width:360px;display:flex;gap:18px;align-items:flex-start"><div class="num">1</div><div class="lbl" style="font-size:28px;line-height:1.25">Bug shows up on the phone</div></div><div id="s7-st1" style="position:absolute;left:1500px;top:440px;width:360px;display:flex;gap:18px;align-items:flex-start"><div class="num">2</div><div class="lbl" style="font-size:28px;line-height:1.25">Write a check that catches it</div></div><div id="s7-st2" style="position:absolute;left:1500px;top:550px;width:360px;display:flex;gap:18px;align-items:flex-start"><div class="num">3</div><div class="lbl" style="font-size:28px;line-height:1.25">Fix it once. Every device works.</div></div>
+
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+function hdrIn(p, t0) {
+  tl.fromTo('#'+p+'-tag', {opacity:0}, {opacity:1, duration:0.2, ease:'power2.out'}, t0);
+  tl.fromTo('#'+p+'-title', {opacity:0, filter:'blur(8px)'}, {opacity:1, filter:'blur(0px)', duration:0.2, ease:'power4.out'}, t0+0.1);
+  tl.fromTo('#'+p+'-sub', {opacity:0, filter:'blur(6px)'}, {opacity:1, filter:'blur(0px)', duration:0.2, ease:'power4.out'}, t0+0.35);
+}
+function popIn(sel, t, from) {
+  tl.fromTo(sel, Object.assign({opacity:0, scale:0.6}, from||{}), {opacity:1, scale:1, x:0, y:0, duration:0.35, ease:'back.out(1.6)'}, t);
+}
+function riseIn(sel, t, dy, stagger) {
+  tl.fromTo(sel, {opacity:0, y:dy||24}, {opacity:1, y:0, duration:0.45, ease:'expo.out', stagger:stagger||0}, t);
+}
+function blurIn(sel, t) {
+  tl.fromTo(sel, {opacity:0, filter:'blur(8px)'}, {opacity:1, filter:'blur(0px)', duration:0.2, ease:'power4.out'}, t);
+}
+function stampIn(sel, t, rot) {
+  tl.fromTo(sel, {opacity:0, scale:1.9, rotation:rot}, {opacity:1, scale:1, rotation:rot, duration:0.22, ease:'power4.in'}, t);
+}
+
+
+hdrIn('s7', 0.1);
+riseIn('#s7-w0,#s7-w1,#s7-w2', 0.5, 24, 0.08);
+tl.fromTo('#s7-core', {opacity:0, y:30}, {opacity:1, y:0, duration:0.45, ease:'expo.out'}, 0.8);
+popIn('#s7-bug', 1.2); blurIn('#s7-st0', 1.25);
+tl.fromTo('#s7-test', {opacity:0, scale:0.9}, {opacity:1, scale:1, duration:0.3, ease:'expo.out'}, 1.9);
+popIn('#s7-tb', 2.05); blurIn('#s7-st1', 2.0);
+tl.fromTo('#s7-tb', {opacity:1}, {opacity:0, duration:0.1, immediateRender:false}, 3.0);
+popIn('#s7-tg', 3.0);
+tl.fromTo('#s7-test', {borderColor:'#F56565'}, {borderColor:'#68D391', duration:0.2}, 3.0);
+tl.fromTo('#s7-up path', {strokeDasharray:130, strokeDashoffset:130}, {strokeDashoffset:0, duration:0.35, ease:'power2.out'}, 3.2);
+tl.fromTo('#s7-bug', {opacity:1}, {opacity:0, duration:0.1, immediateRender:false}, 3.5);
+popIn('#s7-ok0', 3.5); popIn('#s7-ok1', 3.58); popIn('#s7-ok2', 3.66);
+blurIn('#s7-st2', 3.5);
+
+    tl.to('#s7-wrap', {opacity:0, filter:'blur(8px)', duration:0.22, ease:'power3.in'}, 5.30);
+    window.__timelines["s7"] = tl;
+  </script>
+</template>

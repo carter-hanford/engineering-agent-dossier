@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="t102 d102">
+<title id="t102">One rulebook everyone reads first</title>
+<desc id="d102">Chain of command: you have the final say, then the team rulebook, then project notes, then general know-how.</desc>
+<defs>
+<pattern id="grid102" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#1A2A42" stroke-width="1"/></pattern>
+<style>.s{font-family:Inter,"Helvetica Neue",Arial,sans-serif}.m{font-family:"JetBrains Mono",Menlo,monospace}</style>
+</defs>
+<rect width="1600" height="900" fill="#0F1B2D"/>
+<rect width="1600" height="900" fill="url(#grid102)"/>
+<text x="64" y="90" class="m" font-size="16" fill="#F2A93B" letter-spacing="2">DOSSIER · 02</text>
+<text x="64" y="146" class="s" font-size="44" font-weight="700" fill="#F4F1EA">One rulebook everyone reads first</text>
+<text x="64" y="184" class="s" font-size="22" fill="#9FB0C8">Every AI teammate checks the same chain of command before it starts work.</text>
+<line x1="64" y1="212" x2="1536" y2="212" stroke="#2A3D5A" stroke-width="1" stroke-linecap="round"/>
+<text x="1536" y="870" class="s" font-size="14" fill="#5E7391" text-anchor="end">engineering-agent-dossier · github.com/carter-hanford</text>
+<path d="M100 700 L100 259" fill="none" stroke="#F2A93B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100 246 L108 262 L92 262 Z" fill="#F2A93B"/>
+<text x="86" y="473" class="m" font-size="16" font-weight="700" fill="#F2A93B" text-anchor="middle" letter-spacing="3" transform="rotate(-90 86 473)">HIGHER WINS</text>
+<rect x="150" y="236" width="780" height="106" rx="12" fill="#16263D" stroke="#F2A93B" stroke-width="2.5" stroke-opacity="1"/>
+<circle cx="208" cy="289" r="30" fill="#16263D" stroke="#F2A93B" stroke-width="2.5"/>
+<circle cx="208" cy="281.9" r="7.9" fill="none" stroke="#F2A93B" stroke-width="2.5"/>
+<path d="M193 306.6 C193 294.3 223 294.3 223 306.6" fill="none" stroke="#F2A93B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="266" y="282" class="s" font-size="28" font-weight="700" fill="#F4F1EA">You</text>
+<text x="266" y="314" class="s" font-size="19" fill="#9FB0C8">The final say, every time.</text>
+<rect x="785" y="256" width="121" height="32" rx="16" fill="#F2A93B" fill-opacity="0.14" stroke="#F2A93B" stroke-width="1.5"/>
+<text x="845.5" y="277.8" class="s" font-size="16" fill="#F4F1EA" text-anchor="middle">always wins</text>
+<rect x="150" y="356" width="780" height="106" rx="12" fill="#16263D" stroke="#4FD1C5" stroke-width="2" stroke-opacity="1"/>
+<path d="M186 380 H218 L230 392 V438 H186 Z" fill="#16263D" stroke="#4FD1C5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M218 380 V392 H230" fill="none" stroke="#4FD1C5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="198" y="402" width="18" height="5" rx="2.5" fill="#4FD1C5" fill-opacity="0.35"/>
+<rect x="198" y="414" width="13" height="5" rx="2.5" fill="#4FD1C5" fill-opacity="0.35"/>
+<rect x="198" y="426" width="18" height="5" rx="2.5" fill="#4FD1C5" fill-opacity="0.35"/>
+<text x="266" y="402" class="s" font-size="28" font-weight="700" fill="#F4F1EA">The team rulebook</text>
+<text x="266" y="434" class="s" font-size="19" fill="#9FB0C8">How this project is built and checked.</text>
+<rect x="150" y="476" width="780" height="106" rx="12" fill="#16263D" stroke="#4FD1C5" stroke-width="2" stroke-opacity="0.5"/>
+<path d="M186 500 H218 L230 512 V558 H186 Z" fill="#16263D" stroke="#4FD1C5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M218 500 V512 H230" fill="none" stroke="#4FD1C5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="198" y="522" width="18" height="5" rx="2.5" fill="#4FD1C5" fill-opacity="0.35"/>
+<rect x="198" y="534" width="13" height="5" rx="2.5" fill="#4FD1C5" fill-opacity="0.35"/>
+<text x="266" y="522" class="s" font-size="28" font-weight="700" fill="#F4F1EA">Project notes</text>
+<text x="266" y="554" class="s" font-size="19" fill="#9FB0C8">Names and decisions for each part of the project.</text>
+<rect x="150" y="596" width="780" height="106" rx="12" fill="#16263D" stroke="#9FB0C8" stroke-width="2" stroke-opacity="0.7"/>
+<rect x="182" y="622" width="52" height="54" rx="6" fill="#16263D" stroke="#9FB0C8" stroke-width="2"/>
+<line x1="208" y1="622" x2="208" y2="676" stroke="#9FB0C8" stroke-width="2" stroke-linecap="round"/>
+<text x="266" y="642" class="s" font-size="28" font-weight="700" fill="#F4F1EA">General know-how</text>
+<text x="266" y="674" class="s" font-size="19" fill="#9FB0C8">Good habits that work on any project.</text>
+<rect x="980" y="236" width="556" height="466" rx="12" fill="#16263D" stroke="#2A3D5A" stroke-width="2"/>
+<text x="1008" y="280" class="s" font-size="24" font-weight="700" fill="#F4F1EA">When two instructions clash</text>
+<rect x="1008" y="306" width="500" height="82" rx="12" fill="#9FB0C8" fill-opacity="0.08" stroke="#9FB0C8" stroke-width="1.5" stroke-opacity="0.7"/>
+<text x="1028" y="338" class="s" font-size="16" fill="#9FB0C8">General know-how says:</text>
+<text x="1028" y="368" class="s" font-size="20" fill="#F4F1EA">“Test it the usual way.”</text>
+<rect x="1008" y="404" width="500" height="82" rx="12" fill="#4FD1C5" fill-opacity="0.08" stroke="#4FD1C5" stroke-width="1.5"/>
+<text x="1028" y="436" class="s" font-size="16" fill="#4FD1C5">The team rulebook says:</text>
+<text x="1028" y="466" class="s" font-size="20" fill="#F4F1EA">“On this project, test it our way.”</text>
+<path d="M1258 494 L1258 519" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1258 528 L1252 516 L1264 516 Z" fill="#9FB0C8"/>
+<line x1="1036" y1="548" x2="1036" y2="543" stroke="#68D391" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1036" cy="542" r="2" fill="#68D391"/>
+<circle cx="1036" cy="566" r="18" fill="none" stroke="#68D391" stroke-width="2"/>
+<circle cx="1029.2" cy="565" r="2.7" fill="#68D391"/>
+<circle cx="1042.8" cy="565" r="2.7" fill="#68D391"/>
+<text x="1070" y="562" class="s" font-size="20" font-weight="700" fill="#F4F1EA">The AI teammate follows</text>
+<text x="1070" y="588" class="s" font-size="20" font-weight="700" fill="#F4F1EA">the rulebook.</text>
+<text x="1008" y="640" class="s" font-size="16" fill="#9FB0C8">The rulebook is a short file every AI agent reads first</text>
+<text x="1008" y="662" class="s" font-size="16" fill="#9FB0C8">(CLAUDE.md).</text>
+<rect x="64" y="778" width="1472" height="58" rx="12" fill="#F2A93B" fill-opacity="0.08" stroke="#F2A93B" stroke-width="1.5" stroke-opacity="0.6"/>
+<text x="90" y="815" class="s" font-size="21" font-weight="700" fill="#F2A93B">In plain terms:</text>
+<text x="248.5" y="815" class="s" font-size="21" fill="#F4F1EA">when instructions conflict, the higher one wins, and you're always on top.</text>
+</svg>

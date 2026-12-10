@@ -1,0 +1,50 @@
+<template>
+  <link rel="stylesheet" href="assets/dossier.css" />
+  <style>
+    #root { position: absolute; inset: 0; }
+    #s8-wrap { position: absolute; inset: 0; }
+    .lanebar { position:absolute; top:490px; width:216px; height:10px; border-radius:5px; }
+  </style>
+  <div id="root" data-composition-id="s8" data-width="1920" data-height="1080">
+    <div id="s8-wrap">
+
+  <div id="s8-tag" class="tag" style="position:absolute;left:120px;top:296px;font-size:28px">DOSSIER · OPEN TEMPLATE</div>
+  <h1 id="s8-title" class="title" style="position:absolute;left:114px;top:340px;font-size:112px;margin:0;width:1700px">Engineering Agent Dossier</h1>
+  <div id="s8-lane0" class="lanebar" style="left:120px;background:#7AA2F7"></div><div id="s8-lane1" class="lanebar" style="left:352px;background:#B794F4"></div><div id="s8-lane2" class="lanebar" style="left:584px;background:#F687B3"></div><div id="s8-lane3" class="lanebar" style="left:816px;background:#F6AD55"></div><div id="s8-lane4" class="lanebar" style="left:1048px;background:#68D391"></div><div id="s8-lane5" class="lanebar" style="left:1280px;background:#4FD1C5"></div>
+  <div id="s8-url" class="mono" style="position:absolute;left:120px;top:540px;font-size:44px;color:#4FD1C5">github.com/carter-hanford/engineering-agent-dossier</div>
+  <div id="s8-note" class="note" style="position:absolute;left:120px;top:640px">Copy it into your repo. Point every agent at it.</div>
+
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+function hdrIn(p, t0) {
+  tl.fromTo('#'+p+'-tag', {opacity:0}, {opacity:1, duration:0.2, ease:'power2.out'}, t0);
+  tl.fromTo('#'+p+'-title', {opacity:0, filter:'blur(8px)'}, {opacity:1, filter:'blur(0px)', duration:0.2, ease:'power4.out'}, t0+0.1);
+  tl.fromTo('#'+p+'-sub', {opacity:0, filter:'blur(6px)'}, {opacity:1, filter:'blur(0px)', duration:0.2, ease:'power4.out'}, t0+0.35);
+}
+function popIn(sel, t, from) {
+  tl.fromTo(sel, Object.assign({opacity:0, scale:0.6}, from||{}), {opacity:1, scale:1, x:0, y:0, duration:0.35, ease:'back.out(1.6)'}, t);
+}
+function riseIn(sel, t, dy, stagger) {
+  tl.fromTo(sel, {opacity:0, y:dy||24}, {opacity:1, y:0, duration:0.45, ease:'expo.out', stagger:stagger||0}, t);
+}
+function blurIn(sel, t) {
+  tl.fromTo(sel, {opacity:0, filter:'blur(8px)'}, {opacity:1, filter:'blur(0px)', duration:0.2, ease:'power4.out'}, t);
+}
+function stampIn(sel, t, rot) {
+  tl.fromTo(sel, {opacity:0, scale:1.9, rotation:rot}, {opacity:1, scale:1, rotation:rot, duration:0.22, ease:'power4.in'}, t);
+}
+
+
+tl.fromTo('#s8-tag', {opacity:0}, {opacity:1, duration:0.2}, 0.1);
+blurIn('#s8-title', 0.15);
+tl.fromTo('.lanebar', {scaleX:0}, {scaleX:1, duration:0.4, ease:'expo.out', stagger:0.06, transformOrigin:'0% 50%'}, 0.4);
+blurIn('#s8-url', 0.7);
+blurIn('#s8-note', 1.1);
+
+    tl.to('#s8-wrap', {opacity:0, filter:'blur(8px)', duration:0.22, ease:'power3.in'}, 3.60);
+    window.__timelines["s8"] = tl;
+  </script>
+</template>

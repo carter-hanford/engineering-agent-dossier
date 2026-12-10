@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="t106 d106">
+<title id="t106">Fix it once, fixed everywhere</title>
+<desc id="d106">Right way: a phone bug is traced to the shared brain and fixed there, so the website, desktop app and phone app all work. Wrong way: patching only the phone leaves the other two broken.</desc>
+<defs>
+<pattern id="grid106" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#1A2A42" stroke-width="1"/></pattern>
+<style>.s{font-family:Inter,"Helvetica Neue",Arial,sans-serif}.m{font-family:"JetBrains Mono",Menlo,monospace}</style>
+</defs>
+<rect width="1600" height="900" fill="#0F1B2D"/>
+<rect width="1600" height="900" fill="url(#grid106)"/>
+<text x="64" y="90" class="m" font-size="16" fill="#F2A93B" letter-spacing="2">DOSSIER · 06</text>
+<text x="64" y="146" class="s" font-size="44" font-weight="700" fill="#F4F1EA">Fix it once, fixed everywhere</text>
+<text x="64" y="184" class="s" font-size="22" fill="#9FB0C8">If a phone bug really lives in the shared brain, patching the phone just hides it. Fix the brain instead.</text>
+<line x1="64" y1="212" x2="1536" y2="212" stroke="#2A3D5A" stroke-width="1" stroke-linecap="round"/>
+<text x="1536" y="870" class="s" font-size="14" fill="#5E7391" text-anchor="end">engineering-agent-dossier · github.com/carter-hanford</text>
+<rect x="64" y="236" width="724" height="520" rx="12" fill="#16263D" stroke="#68D391" stroke-width="2" stroke-opacity="0.7"/>
+<circle cx="102" cy="280" r="15" fill="#68D391"/>
+<path d="M95.6 280.5 L100.4 285.4 L109 274.6" fill="none" stroke="#0F1B2D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="130" y="288" class="s" font-size="24" font-weight="700" fill="#F4F1EA">Right way: fix the shared brain</text>
+<rect x="276" y="316" width="300" height="40" rx="20" fill="#F2A93B" fill-opacity="0.14" stroke="#F2A93B" stroke-width="1.5"/>
+<text x="426" y="342.5" class="s" font-size="18" fill="#F4F1EA" text-anchor="middle">Bug reported on the phone</text>
+<path d="M426 358 L426 387" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M426 396 L420 384 L432 384 Z" fill="#9FB0C8"/>
+<rect x="256" y="398" width="340" height="66" rx="14" fill="#7AA2F7" fill-opacity="0.16" stroke="#7AA2F7" stroke-width="2.5"/>
+<text x="426" y="440" class="s" font-size="22" font-weight="700" fill="#F4F1EA" text-anchor="middle">Shared brain: fixed here</text>
+<path d="M426 466 L426 486 L206 486 L206 511" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M206 520 L200 508 L212 508 Z" fill="#9FB0C8"/>
+<path d="M426 466 L426 511" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M426 520 L420 508 L432 508 Z" fill="#9FB0C8"/>
+<path d="M426 466 L426 486 L646 486 L646 511" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M646 520 L640 508 L652 508 Z" fill="#9FB0C8"/>
+<rect x="180.5" y="547.8" width="51" height="88.4" rx="8.5" fill="#16263D" stroke="#B794F4" stroke-width="2.5"/>
+<rect x="185.6" y="558" width="40.8" height="62.9" rx="2.5" fill="#B794F4" fill-opacity="0.12"/>
+<circle cx="206" cy="628.6" r="2.5" fill="#B794F4"/>
+<circle cx="176" cy="676" r="13" fill="#68D391"/>
+<path d="M170.4 676.5 L174.6 680.6 L182 671.4" fill="none" stroke="#0F1B2D" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="196" y="683" class="s" font-size="20" fill="#F4F1EA">Phone</text>
+<rect x="370.8" y="551.2" width="110.5" height="81.6" rx="6.8" fill="#16263D" stroke="#B794F4" stroke-width="2.5"/>
+<line x1="370.8" y1="569.9" x2="481.2" y2="569.9" stroke="#B794F4" stroke-width="2" stroke-linecap="round"/>
+<circle cx="380.9" cy="560.6" r="2.5" fill="#B794F4"/>
+<circle cx="389.4" cy="560.6" r="2.5" fill="#B794F4"/>
+<circle cx="397.9" cy="560.6" r="2.5" fill="#B794F4"/>
+<rect x="379.2" y="578.4" width="93.5" height="45.9" rx="2.5" fill="#B794F4" fill-opacity="0.12"/>
+<circle cx="396" cy="676" r="13" fill="#68D391"/>
+<path d="M390.4 676.5 L394.6 680.6 L402 671.4" fill="none" stroke="#0F1B2D" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="416" y="683" class="s" font-size="20" fill="#F4F1EA">Website</text>
+<rect x="590.8" y="549.5" width="110.5" height="71.4" rx="6.8" fill="#16263D" stroke="#B794F4" stroke-width="2.5"/>
+<rect x="597.5" y="556.3" width="96.9" height="57.8" rx="2.5" fill="#B794F4" fill-opacity="0.12"/>
+<line x1="646" y1="620.9" x2="646" y2="632.8" stroke="#B794F4" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="623.9" y1="634.5" x2="668.1" y2="634.5" stroke="#B794F4" stroke-width="3" stroke-linecap="round"/>
+<circle cx="616" cy="676" r="13" fill="#68D391"/>
+<path d="M610.4 676.5 L614.6 680.6 L622 671.4" fill="none" stroke="#0F1B2D" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="636" y="683" class="s" font-size="20" fill="#F4F1EA">Desktop</text>
+<text x="426" y="730" class="s" font-size="18" fill="#9FB0C8" text-anchor="middle">All three apps work, and a test keeps it that way.</text>
+<rect x="812" y="236" width="724" height="520" rx="12" fill="#16263D" stroke="#F56565" stroke-width="2" stroke-opacity="0.7"/>
+<circle cx="850" cy="280" r="15" fill="#F56565"/>
+<path d="M844.6 274.6 L855.4 285.4 M855.4 274.6 L844.6 285.4" fill="none" stroke="#0F1B2D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="878" y="288" class="s" font-size="24" font-weight="700" fill="#F4F1EA">Wrong way: patch only the phone</text>
+<rect x="1024" y="316" width="300" height="40" rx="20" fill="#F2A93B" fill-opacity="0.14" stroke="#F2A93B" stroke-width="1.5"/>
+<text x="1174" y="342.5" class="s" font-size="18" fill="#F4F1EA" text-anchor="middle">Bug reported on the phone</text>
+<rect x="1054" y="398" width="340" height="66" rx="14" fill="none" stroke="#9FB0C8" stroke-width="1.5" stroke-opacity="0.6" stroke-dasharray="6 5"/>
+<text x="1224" y="440" class="s" font-size="20" fill="#9FB0C8" text-anchor="middle">Shared brain: bug still here</text>
+<path d="M1024 336 L954 336 L954 511" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M954 520 L948 508 L960 508 Z" fill="#9FB0C8"/>
+<text x="968" y="500" class="s" font-size="16" fill="#F56565">patched here</text>
+<rect x="928.5" y="547.8" width="51" height="88.4" rx="8.5" fill="#16263D" stroke="#B794F4" stroke-width="2.5"/>
+<rect x="933.6" y="558" width="40.8" height="62.9" rx="2.5" fill="#B794F4" fill-opacity="0.12"/>
+<circle cx="954" cy="628.6" r="2.5" fill="#B794F4"/>
+<circle cx="924" cy="676" r="13" fill="#68D391"/>
+<path d="M918.4 676.5 L922.6 680.6 L930 671.4" fill="none" stroke="#0F1B2D" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="944" y="683" class="s" font-size="20" fill="#F4F1EA">Phone</text>
+<rect x="1118.8" y="551.2" width="110.5" height="81.6" rx="6.8" fill="#16263D" stroke="#B794F4" stroke-width="2.5"/>
+<line x1="1118.8" y1="569.9" x2="1229.2" y2="569.9" stroke="#B794F4" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1129" cy="560.6" r="2.5" fill="#B794F4"/>
+<circle cx="1137.5" cy="560.6" r="2.5" fill="#B794F4"/>
+<circle cx="1146" cy="560.6" r="2.5" fill="#B794F4"/>
+<rect x="1127.2" y="578.4" width="93.5" height="45.9" rx="2.5" fill="#B794F4" fill-opacity="0.12"/>
+<circle cx="1144" cy="676" r="13" fill="#F56565"/>
+<path d="M1139.4 671.4 L1148.6 680.6 M1148.6 671.4 L1139.4 680.6" fill="none" stroke="#0F1B2D" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1164" y="683" class="s" font-size="20" fill="#F4F1EA">Website</text>
+<rect x="1338.8" y="549.5" width="110.5" height="71.4" rx="6.8" fill="#16263D" stroke="#B794F4" stroke-width="2.5"/>
+<rect x="1345.5" y="556.3" width="96.9" height="57.8" rx="2.5" fill="#B794F4" fill-opacity="0.12"/>
+<line x1="1394" y1="620.9" x2="1394" y2="632.8" stroke="#B794F4" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="1371.9" y1="634.5" x2="1416.1" y2="634.5" stroke="#B794F4" stroke-width="3" stroke-linecap="round"/>
+<circle cx="1364" cy="676" r="13" fill="#F56565"/>
+<path d="M1359.4 671.4 L1368.6 680.6 M1368.6 671.4 L1359.4 680.6" fill="none" stroke="#0F1B2D" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1384" y="683" class="s" font-size="20" fill="#F4F1EA">Desktop</text>
+<text x="1174" y="730" class="s" font-size="18" fill="#9FB0C8" text-anchor="middle">The website and desktop app keep the bug.</text>
+<rect x="64" y="778" width="1472" height="58" rx="12" fill="#F2A93B" fill-opacity="0.08" stroke="#F2A93B" stroke-width="1.5" stroke-opacity="0.6"/>
+<text x="90" y="815" class="s" font-size="21" font-weight="700" fill="#F2A93B">In plain terms:</text>
+<text x="248.5" y="815" class="s" font-size="21" fill="#F4F1EA">fix the real cause once, and the same bug doesn't come back somewhere else.</text>
+</svg>

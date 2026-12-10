@@ -1,0 +1,8 @@
+.DS_Store
+assets/video-src/.hyperframes/
+assets/video-src/node_modules/
+__pycache__/
+assets/video-src/.thumbnails/
+assets/video-src/SPEC.md
+assets/video-src/REVIEW.md
+assets/video-src/DESIGN.md

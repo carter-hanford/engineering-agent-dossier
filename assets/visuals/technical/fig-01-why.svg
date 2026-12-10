@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="t1 d1">
+<title id="t1">Why agent teams break at scale</title>
+<desc id="d1">Six failure modes of large agent teams on the left, each mapped to the dossier rule that fixes it on the right.</desc>
+<defs>
+<pattern id="grid1" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#1A2A42" stroke-width="1"/></pattern>
+<style>.s{font-family:Inter,"Helvetica Neue",Arial,sans-serif}.m{font-family:"JetBrains Mono",Menlo,monospace}</style>
+</defs>
+<rect width="1600" height="900" fill="#0F1B2D"/>
+<rect width="1600" height="900" fill="url(#grid1)"/>
+<text x="64" y="90" class="m" font-size="16" fill="#F2A93B" letter-spacing="2">DOSSIER · FIG 01</text>
+<text x="64" y="146" class="s" font-size="44" font-weight="700" fill="#F4F1EA">Why agent teams break at scale</text>
+<text x="64" y="184" class="s" font-size="22" fill="#9FB0C8">Six ways a team of AI coding agents stalls, and the dossier rule that fixes each one.</text>
+<line x1="64" y1="212" x2="1536" y2="212" stroke="#2A3D5A" stroke-width="1" stroke-linecap="round"/>
+<text x="1536" y="870" class="s" font-size="14" fill="#5E7391" text-anchor="end">engineering-agent-dossier · github.com/carter-hanford</text>
+<text x="64" y="870" class="s" font-size="14" fill="#5E7391">Source: ENGINEERING-AGENT-DOSSIER.md § 1 to 5</text>
+<circle cx="78" cy="239" r="12" fill="#F56565"/>
+<path d="M73.7 234.7 L82.3 243.3 M82.3 234.7 L73.7 243.3" fill="none" stroke="#0F1B2D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="246" class="s" font-size="20" font-weight="700" fill="#F4F1EA">Without a standard</text>
+<circle cx="718" cy="239" r="12" fill="#68D391"/>
+<path d="M712.9 239.4 L716.7 243.3 L723.6 234.7" fill="none" stroke="#0F1B2D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="740" y="246" class="s" font-size="20" font-weight="700" fill="#F4F1EA">With the dossier</text>
+<rect x="64" y="266" width="560" height="84" rx="12" fill="#16263D" stroke="#2A3D5A" stroke-width="2"/>
+<circle cx="92" cy="308" r="11" fill="#F56565"/>
+<path d="M88.1 304.1 L95.9 311.9 M95.9 304.1 L88.1 311.9" fill="none" stroke="#0F1B2D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="118" y="301" class="s" font-size="20" font-weight="700" fill="#F4F1EA">One build lock for everyone</text>
+<text x="118" y="328" class="s" font-size="16" fill="#9FB0C8">Every agent queues behind one machine for full builds</text>
+<path d="M638 308 L681 308" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M690 308 L678 314 L678 302 Z" fill="#9FB0C8"/>
+<rect x="704" y="266" width="832" height="84" rx="12" fill="#16263D" stroke="#4FD1C5" stroke-width="2" stroke-opacity="0.55"/>
+<circle cx="732" cy="308" r="11" fill="#68D391"/>
+<path d="M727.3 308.4 L730.8 311.9 L737.1 304.1" fill="none" stroke="#0F1B2D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="758" y="301" class="s" font-size="20" font-weight="700" fill="#F4F1EA">Local worktrees + parallel CI</text>
+<text x="758" y="328" class="s" font-size="16" fill="#9FB0C8">Fast, affected-only tests per worktree. Full builds on parallel CI, shared cache.</text>
+<text x="1516" y="301" class="m" font-size="14" fill="#4FD1C5" text-anchor="end">§ 2.B</text>
+<rect x="64" y="360" width="560" height="84" rx="12" fill="#16263D" stroke="#2A3D5A" stroke-width="2"/>
+<circle cx="92" cy="402" r="11" fill="#F56565"/>
+<path d="M88.1 398.1 L95.9 405.9 M95.9 398.1 L88.1 405.9" fill="none" stroke="#0F1B2D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="118" y="395" class="s" font-size="20" font-weight="700" fill="#F4F1EA">Rules drift as context grows</text>
+<text x="118" y="422" class="s" font-size="16" fill="#9FB0C8">Conflicting rules pile up; agents drift off the architecture</text>
+<path d="M638 402 L681 402" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M690 402 L678 408 L678 396 Z" fill="#9FB0C8"/>
+<rect x="704" y="360" width="832" height="84" rx="12" fill="#16263D" stroke="#4FD1C5" stroke-width="2" stroke-opacity="0.55"/>
+<circle cx="732" cy="402" r="11" fill="#68D391"/>
+<path d="M727.3 402.4 L730.8 405.9 L737.1 398.1" fill="none" stroke="#0F1B2D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="758" y="395" class="s" font-size="20" font-weight="700" fill="#F4F1EA">4-tier precedence + scoped CLAUDE.md</text>
+<text x="758" y="422" class="s" font-size="16" fill="#9FB0C8">Human lead &gt; dossier &gt; specs &gt; skills. Each folder adds ~25 lines, not 200+.</text>
+<text x="1516" y="395" class="m" font-size="14" fill="#4FD1C5" text-anchor="end">§ 1</text>
+<rect x="64" y="454" width="560" height="84" rx="12" fill="#16263D" stroke="#2A3D5A" stroke-width="2"/>
+<circle cx="92" cy="496" r="11" fill="#F56565"/>
+<path d="M88.1 492.1 L95.9 499.9 M95.9 492.1 L88.1 499.9" fill="none" stroke="#0F1B2D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="118" y="489" class="s" font-size="20" font-weight="700" fill="#F4F1EA">Agents debate each other</text>
+<text x="118" y="516" class="s" font-size="16" fill="#9FB0C8">Multi-turn arguments over minor style details</text>
+<path d="M638 496 L681 496" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M690 496 L678 502 L678 490 Z" fill="#9FB0C8"/>
+<rect x="704" y="454" width="832" height="84" rx="12" fill="#16263D" stroke="#4FD1C5" stroke-width="2" stroke-opacity="0.55"/>
+<circle cx="732" cy="496" r="11" fill="#68D391"/>
+<path d="M727.3 496.4 L730.8 499.9 L737.1 492.1" fill="none" stroke="#0F1B2D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="758" y="489" class="s" font-size="20" font-weight="700" fill="#F4F1EA">Quiet protocol</text>
+<text x="758" y="516" class="s" font-size="16" fill="#9FB0C8">Talk through contract files. Messages only for handoffs, blockers, decisions.</text>
+<text x="1516" y="489" class="m" font-size="14" fill="#4FD1C5" text-anchor="end">§ 2.A</text>
+<rect x="64" y="548" width="560" height="84" rx="12" fill="#16263D" stroke="#2A3D5A" stroke-width="2"/>
+<circle cx="92" cy="590" r="11" fill="#F56565"/>
+<path d="M88.1 586.1 L95.9 593.9 M95.9 586.1 L88.1 593.9" fill="none" stroke="#0F1B2D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="118" y="583" class="s" font-size="20" font-weight="700" fill="#F4F1EA">Agents rewrite each other's lanes</text>
+<text x="118" y="610" class="s" font-size="16" fill="#9FB0C8">Silent edits to code another agent owns</text>
+<path d="M638 590 L681 590" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M690 590 L678 596 L678 584 Z" fill="#9FB0C8"/>
+<rect x="704" y="548" width="832" height="84" rx="12" fill="#16263D" stroke="#4FD1C5" stroke-width="2" stroke-opacity="0.55"/>
+<circle cx="732" cy="590" r="11" fill="#68D391"/>
+<path d="M727.3 590.4 L730.8 593.9 L737.1 586.1" fill="none" stroke="#0F1B2D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="758" y="583" class="s" font-size="20" font-weight="700" fill="#F4F1EA">Strict lane ownership</text>
+<text x="758" y="610" class="s" font-size="16" fill="#9FB0C8">Each agent owns a named lane. Cross-lane needs become a logged contract handoff.</text>
+<text x="1516" y="583" class="m" font-size="14" fill="#4FD1C5" text-anchor="end">§ 2.A</text>
+<rect x="64" y="642" width="560" height="84" rx="12" fill="#16263D" stroke="#2A3D5A" stroke-width="2"/>
+<circle cx="92" cy="684" r="11" fill="#F56565"/>
+<path d="M88.1 680.1 L95.9 687.9 M95.9 680.1 L88.1 687.9" fill="none" stroke="#0F1B2D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="118" y="677" class="s" font-size="20" font-weight="700" fill="#F4F1EA">Slow, brittle UI tests</text>
+<text x="118" y="704" class="s" font-size="16" fill="#9FB0C8">Cycles burned on slow browser and emulator runs</text>
+<path d="M638 684 L681 684" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M690 684 L678 690 L678 678 Z" fill="#9FB0C8"/>
+<rect x="704" y="642" width="832" height="84" rx="12" fill="#16263D" stroke="#4FD1C5" stroke-width="2" stroke-opacity="0.55"/>
+<circle cx="732" cy="684" r="11" fill="#68D391"/>
+<path d="M727.3 684.4 L730.8 687.9 L737.1 680.1" fill="none" stroke="#0F1B2D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="758" y="677" class="s" font-size="20" font-weight="700" fill="#F4F1EA">Seam tests + runtime budgets</text>
+<text x="758" y="704" class="s" font-size="16" fill="#9FB0C8">Prototype first, test at the DOM seam, diff goldens off-screen, keep tiers fast.</text>
+<text x="1516" y="677" class="m" font-size="14" fill="#4FD1C5" text-anchor="end">§ 4, 5</text>
+<rect x="64" y="736" width="560" height="84" rx="12" fill="#16263D" stroke="#2A3D5A" stroke-width="2"/>
+<circle cx="92" cy="778" r="11" fill="#F56565"/>
+<path d="M88.1 774.1 L95.9 781.9 M95.9 774.1 L88.1 781.9" fill="none" stroke="#0F1B2D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="118" y="771" class="s" font-size="20" font-weight="700" fill="#F4F1EA">Logic patched in one platform</text>
+<text x="118" y="798" class="s" font-size="16" fill="#9FB0C8">Fixed on one device, still broken on the others</text>
+<path d="M638 778 L681 778" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M690 778 L678 784 L678 772 Z" fill="#9FB0C8"/>
+<rect x="704" y="736" width="832" height="84" rx="12" fill="#16263D" stroke="#4FD1C5" stroke-width="2" stroke-opacity="0.55"/>
+<circle cx="732" cy="778" r="11" fill="#68D391"/>
+<path d="M727.3 778.4 L730.8 781.9 L737.1 774.1" fill="none" stroke="#0F1B2D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="758" y="771" class="s" font-size="20" font-weight="700" fill="#F4F1EA">One shared core, thin shells</text>
+<text x="758" y="798" class="s" font-size="16" fill="#9FB0C8">Logic lives once in core/. Fix it there and every device gets the fix.</text>
+<text x="1516" y="771" class="m" font-size="14" fill="#4FD1C5" text-anchor="end">§ 3, 5</text>
+</svg>

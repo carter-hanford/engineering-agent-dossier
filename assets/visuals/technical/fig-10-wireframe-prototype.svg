@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" role="img" aria-labelledby="t10 d10">
+<title id="t10">Prototype first, then test what users see</title>
+<desc id="d10">Wireframe of an app screen during /prototype with a floating variant switcher and numbered callouts for the seam tests written after the design locks.</desc>
+<defs>
+<pattern id="grid10" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#1A2A42" stroke-width="1"/></pattern>
+<style>.s{font-family:Inter,"Helvetica Neue",Arial,sans-serif}.m{font-family:"JetBrains Mono",Menlo,monospace}</style>
+</defs>
+<rect width="1600" height="1200" fill="#0F1B2D"/>
+<rect width="1600" height="1200" fill="url(#grid10)"/>
+<text x="64" y="90" class="m" font-size="16" fill="#F2A93B" letter-spacing="2">DOSSIER · FIG 10 · WIREFRAME</text>
+<text x="64" y="146" class="s" font-size="44" font-weight="700" fill="#F4F1EA">Prototype first, then test what users see</text>
+<text x="64" y="184" class="s" font-size="22" fill="#9FB0C8">While the design is open, agents build switchable variants. Once it locks, these behaviors get seam tests.</text>
+<line x1="64" y1="212" x2="1536" y2="212" stroke="#2A3D5A" stroke-width="1" stroke-linecap="round"/>
+<text x="1536" y="1170" class="s" font-size="14" fill="#5E7391" text-anchor="end">engineering-agent-dossier · github.com/carter-hanford</text>
+<text x="64" y="1170" class="s" font-size="14" fill="#5E7391">Source: ENGINEERING-AGENT-DOSSIER.md § 5, Stages 1 and 2</text>
+<rect x="64" y="232" width="345.9" height="36" rx="18" fill="#F2A93B" fill-opacity="0.14" stroke="#F2A93B" stroke-width="1.5"/>
+<text x="236.9" y="255.8" class="m" font-size="16" fill="#F4F1EA" text-anchor="middle">NOW: /prototype, no E2E tests yet</text>
+<path d="M421.9 250 L456.9 250" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M465.9 250 L453.9 256 L453.9 244 Z" fill="#9FB0C8"/>
+<rect x="475.9" y="232" width="403.6" height="36" rx="18" fill="#68D391" fill-opacity="0.14" stroke="#68D391" stroke-width="1.5"/>
+<text x="677.7" y="255.8" class="m" font-size="16" fill="#F4F1EA" text-anchor="middle">AFTER THE DESIGN LOCKS: /tdd seam tests</text>
+<rect x="64" y="300" width="896" height="660" rx="12" fill="none" stroke="#9FB0C8" stroke-width="1.5" stroke-opacity="0.7"/>
+<line x1="64" y1="348" x2="960" y2="348" stroke="#9FB0C8" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.5"/>
+<circle cx="90" cy="324" r="6" fill="none" stroke="#9FB0C8" stroke-width="1.5"/>
+<circle cx="110" cy="324" r="6" fill="none" stroke="#9FB0C8" stroke-width="1.5"/>
+<circle cx="130" cy="324" r="6" fill="none" stroke="#9FB0C8" stroke-width="1.5"/>
+<rect x="168" y="310" width="520" height="28" rx="14" fill="none" stroke="#9FB0C8" stroke-width="1.2" stroke-opacity="0.5"/>
+<text x="184" y="330" class="m" font-size="14" fill="#9FB0C8">localhost:3000/projects/new</text>
+<text x="411.6" y="330" class="m" font-size="14" font-weight="700" fill="#F2A93B">?variant=b</text>
+<rect x="84" y="368" width="170" height="572" rx="8" fill="none" stroke="#9FB0C8" stroke-width="1.5" stroke-opacity="0.7"/>
+<rect x="104" y="396" width="130" height="10" rx="5" fill="#2A3D5A"/>
+<rect x="104" y="430" width="110" height="10" rx="5" fill="#2A3D5A"/>
+<rect x="104" y="464" width="130" height="10" rx="5" fill="#2A3D5A"/>
+<rect x="104" y="498" width="110" height="10" rx="5" fill="#2A3D5A"/>
+<rect x="104" y="532" width="130" height="10" rx="5" fill="#2A3D5A"/>
+<rect x="104" y="566" width="110" height="10" rx="5" fill="#2A3D5A"/>
+<text x="278" y="400" class="s" font-size="24" font-weight="700" fill="#F4F1EA">Create project</text>
+<rect x="278" y="416" width="300" height="8" rx="4" fill="#2A3D5A"/>
+<text x="278" y="460" class="s" font-size="15" fill="#9FB0C8">Project name</text>
+<rect x="272" y="466" width="352" height="54" rx="10" fill="none" stroke="#F2A93B" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="278" y="472" width="340" height="42" rx="8" fill="none" stroke="#9FB0C8" stroke-width="1.5" stroke-opacity="0.7"/>
+<text x="278" y="538" class="s" font-size="14" fill="#F56565">Name is required</text>
+<text x="278" y="576" class="s" font-size="15" fill="#9FB0C8">Team</text>
+<rect x="278" y="588" width="340" height="42" rx="8" fill="none" stroke="#9FB0C8" stroke-width="1.5" stroke-opacity="0.7"/>
+<path d="M590 606 l8 8 l8 -8" fill="none" stroke="#9FB0C8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="278" y="652" width="120" height="44" rx="8" fill="#4FD1C5" fill-opacity="0.15" stroke="#4FD1C5" stroke-width="1.5"/>
+<text x="338" y="680" class="s" font-size="17" font-weight="700" fill="#F4F1EA" text-anchor="middle">Save</text>
+<rect x="414" y="652" width="120" height="44" rx="8" fill="none" stroke="#9FB0C8" stroke-width="1.5" stroke-opacity="0.7"/>
+<text x="474" y="680" class="s" font-size="17" fill="#9FB0C8" text-anchor="middle">Cancel</text>
+<text x="278" y="740" class="s" font-size="18" font-weight="700" fill="#F4F1EA">Recent projects</text>
+<rect x="278" y="754" width="640" height="52" rx="8" fill="#F56565" fill-opacity="0.08" stroke="#F56565" stroke-width="1.5" stroke-opacity="0.7"/>
+<text x="296" y="786" class="s" font-size="15" fill="#F4F1EA">Couldn't load projects.</text>
+<rect x="818" y="764" width="84" height="32" rx="6" fill="none" stroke="#F4F1EA" stroke-width="1.2"/>
+<text x="860" y="785" class="s" font-size="14" fill="#F4F1EA" text-anchor="middle">Retry</text>
+<rect x="278" y="828" width="640" height="12" rx="6" fill="#2A3D5A"/>
+<rect x="278" y="854" width="520" height="12" rx="6" fill="#2A3D5A"/>
+<rect x="294" y="886" width="470" height="50" rx="25" fill="#0F1B2D" stroke="#F2A93B" stroke-width="2"/>
+<text x="318" y="917" class="m" font-size="13" font-weight="700" fill="#F2A93B" letter-spacing="1">PROTOTYPE</text>
+<rect x="418" y="895" width="44" height="32" rx="8" fill="none" stroke="#9FB0C8" stroke-width="1.5"/>
+<text x="440" y="917" class="s" font-size="16" font-weight="700" fill="#9FB0C8" text-anchor="middle">A</text>
+<rect x="470" y="895" width="44" height="32" rx="8" fill="#F2A93B" fill-opacity="0.25" stroke="#F2A93B" stroke-width="1.5"/>
+<text x="492" y="917" class="s" font-size="16" font-weight="700" fill="#F2A93B" text-anchor="middle">B</text>
+<rect x="522" y="895" width="44" height="32" rx="8" fill="none" stroke="#9FB0C8" stroke-width="1.5"/>
+<text x="544" y="917" class="s" font-size="16" font-weight="700" fill="#9FB0C8" text-anchor="middle">C</text>
+<rect x="590" y="895" width="112.3" height="32" rx="16" fill="#4FD1C5" fill-opacity="0.14" stroke="#4FD1C5" stroke-width="1.5"/>
+<text x="646.1" y="916" class="m" font-size="14" fill="#F4F1EA" text-anchor="middle">mock state</text>
+<text x="64" y="1000" class="s" font-size="15" fill="#9FB0C8">Viewport contracts (no real devices)</text>
+<rect x="64" y="1028" width="40" height="70" rx="6" fill="none" stroke="#9FB0C8" stroke-width="1.5" stroke-opacity="0.7"/>
+<rect x="72" y="1040" width="24" height="6" rx="3" fill="#2A3D5A"/>
+<text x="84" y="1122" class="m" font-size="14" fill="#9FB0C8" text-anchor="middle">mobile</text>
+<rect x="140" y="1014" width="64" height="84" rx="6" fill="none" stroke="#9FB0C8" stroke-width="1.5" stroke-opacity="0.7"/>
+<rect x="148" y="1026" width="48" height="6" rx="3" fill="#2A3D5A"/>
+<text x="172" y="1122" class="m" font-size="14" fill="#9FB0C8" text-anchor="middle">tablet</text>
+<rect x="240" y="1014" width="120" height="84" rx="6" fill="none" stroke="#9FB0C8" stroke-width="1.5" stroke-opacity="0.7"/>
+<rect x="248" y="1026" width="104" height="6" rx="3" fill="#2A3D5A"/>
+<text x="300" y="1122" class="m" font-size="14" fill="#9FB0C8" text-anchor="middle">desktop</text>
+<circle cx="390" cy="662" r="14" fill="#F2A93B"/>
+<text x="390" y="667" class="s" font-size="15" font-weight="700" fill="#0F1B2D" text-anchor="middle">1</text>
+<circle cx="934" cy="766" r="14" fill="#F2A93B"/>
+<text x="934" y="771" class="s" font-size="15" font-weight="700" fill="#0F1B2D" text-anchor="middle">2</text>
+<circle cx="638" cy="532" r="14" fill="#F2A93B"/>
+<text x="638" y="537" class="s" font-size="15" font-weight="700" fill="#0F1B2D" text-anchor="middle">3</text>
+<circle cx="638" cy="470" r="14" fill="#F2A93B"/>
+<text x="638" y="475" class="s" font-size="15" font-weight="700" fill="#0F1B2D" text-anchor="middle">4</text>
+<circle cx="402" cy="1056" r="14" fill="#F2A93B"/>
+<text x="402" y="1061" class="s" font-size="15" font-weight="700" fill="#0F1B2D" text-anchor="middle">5</text>
+<rect x="1000" y="300" width="536" height="146" rx="12" fill="none" stroke="#9FB0C8" stroke-width="1.5" stroke-opacity="0.7"/>
+<circle cx="1034" cy="336" r="14" fill="#F2A93B"/>
+<text x="1034" y="341" class="s" font-size="15" font-weight="700" fill="#0F1B2D" text-anchor="middle">1</text>
+<text x="1062" y="342" class="s" font-size="20" font-weight="700" fill="#F4F1EA">Query by role and label</text>
+<text x="1028" y="376" class="m" font-size="15" fill="#68D391">getByRole('button', { name: 'Save' })</text>
+<text x="1028" y="404" class="s" font-size="16" fill="#9FB0C8">Never CSS classes or data-testid internals.</text>
+<rect x="1000" y="458" width="536" height="146" rx="12" fill="none" stroke="#9FB0C8" stroke-width="1.5" stroke-opacity="0.7"/>
+<circle cx="1034" cy="494" r="14" fill="#F2A93B"/>
+<text x="1034" y="499" class="s" font-size="15" font-weight="700" fill="#0F1B2D" text-anchor="middle">2</text>
+<text x="1062" y="500" class="s" font-size="20" font-weight="700" fill="#F4F1EA">Loading, success, error</text>
+<text x="1028" y="534" class="s" font-size="16" fill="#9FB0C8">Click Save: loading state, then success. Force an error: a banner</text>
+<text x="1028" y="557" class="s" font-size="16" fill="#9FB0C8">with a Retry button.</text>
+<rect x="1000" y="616" width="536" height="146" rx="12" fill="none" stroke="#9FB0C8" stroke-width="1.5" stroke-opacity="0.7"/>
+<circle cx="1034" cy="652" r="14" fill="#F2A93B"/>
+<text x="1034" y="657" class="s" font-size="15" font-weight="700" fill="#0F1B2D" text-anchor="middle">3</text>
+<text x="1062" y="658" class="s" font-size="20" font-weight="700" fill="#F4F1EA">Form validation</text>
+<text x="1028" y="692" class="s" font-size="16" fill="#9FB0C8">Empty submit shows an inline error. A valid submit sends an</text>
+<text x="1028" y="715" class="s" font-size="16" fill="#9FB0C8">exact typed payload to core.</text>
+<rect x="1000" y="774" width="536" height="146" rx="12" fill="none" stroke="#9FB0C8" stroke-width="1.5" stroke-opacity="0.7"/>
+<circle cx="1034" cy="810" r="14" fill="#F2A93B"/>
+<text x="1034" y="815" class="s" font-size="15" font-weight="700" fill="#0F1B2D" text-anchor="middle">4</text>
+<text x="1062" y="816" class="s" font-size="20" font-weight="700" fill="#F4F1EA">Keyboard and focus</text>
+<text x="1028" y="850" class="s" font-size="16" fill="#9FB0C8">Tab order reaches every control. Escape closes a modal and</text>
+<text x="1028" y="873" class="s" font-size="16" fill="#9FB0C8">restores focus.</text>
+<rect x="1000" y="932" width="536" height="146" rx="12" fill="none" stroke="#9FB0C8" stroke-width="1.5" stroke-opacity="0.7"/>
+<circle cx="1034" cy="968" r="14" fill="#F2A93B"/>
+<text x="1034" y="973" class="s" font-size="15" font-weight="700" fill="#0F1B2D" text-anchor="middle">5</text>
+<text x="1062" y="974" class="s" font-size="20" font-weight="700" fill="#F4F1EA">Breakpoints</text>
+<text x="1028" y="1008" class="s" font-size="16" fill="#9FB0C8">Render at mobile, tablet and desktop with mock state. Critical</text>
+<text x="1028" y="1031" class="s" font-size="16" fill="#9FB0C8">controls stay visible.</text>
+<text x="1000" y="1106" class="s" font-size="16" fill="#9FB0C8">Each test mocks only the network or core boundary.</text>
+</svg>

@@ -1,0 +1,82 @@
+<template>
+  <link rel="stylesheet" href="assets/dossier.css" />
+  <style>
+    #root { position: absolute; inset: 0; }
+    #s6-wrap { position: absolute; inset: 0; }
+    .tick { position:absolute; width:14px; height:60px; border-radius:4px; background:#68D391; }
+  </style>
+  <div id="root" data-composition-id="s6" data-width="1920" data-height="1080">
+    <div id="s6-wrap">
+
+  <div class="hdr"><div id="s6-tag" class="tag">DOSSIER · FIG 05</div><h2 id="s6-title" class="title">Check work constantly</h2><p id="s6-sub" class="sub">Quick checks after every change. The full check only before release.</p></div>
+  <div id="s6-r0" class="agent" style="--lane:#68D391;left:80px;top:300px;width:1760px;height:128px;gap:22px"><div class="bar"></div><div style="width:500px"><div class="aname" style="font-size:32px">Full check</div><div class="note">only before release</div></div><div class="lbl" style="color:#68D391;font-weight:700;width:300px">before release</div></div><div id="s6-ci" class="panel" style="left:1100px;top:324px;width:700px;height:80px;border-color:#68D391;display:flex;align-items:center;justify-content:center;gap:18px"><div class="badge ok" style="position:relative">&#10003;</div><div class="lbl">Runs on separate machines</div></div><div id="s6-r1" class="agent" style="--lane:#68D391;left:80px;top:450px;width:1760px;height:128px;gap:22px"><div class="bar"></div><div style="width:500px"><div class="aname" style="font-size:32px">Screen checks</div><div class="note">when screens change</div></div><div class="lbl" style="color:#68D391;font-weight:700;width:300px">a few minutes</div></div><div id="s6-k1_0" class="tick" style="left:1060px;top:484px"></div><div id="s6-k1_1" class="tick" style="left:1090px;top:484px"></div><div id="s6-r2" class="agent" style="--lane:#68D391;left:80px;top:600px;width:1760px;height:128px;gap:22px"><div class="bar"></div><div style="width:500px"><div class="aname" style="font-size:32px">Bigger checks</div><div class="note">when the brain changes</div></div><div class="lbl" style="color:#68D391;font-weight:700;width:300px">about a minute</div></div><div id="s6-k2_0" class="tick" style="left:1060px;top:634px"></div><div id="s6-k2_1" class="tick" style="left:1090px;top:634px"></div><div id="s6-k2_2" class="tick" style="left:1120px;top:634px"></div><div id="s6-k2_3" class="tick" style="left:1150px;top:634px"></div><div id="s6-k2_4" class="tick" style="left:1180px;top:634px"></div><div id="s6-k2_5" class="tick" style="left:1210px;top:634px"></div><div id="s6-k2_6" class="tick" style="left:1240px;top:634px"></div><div id="s6-r3" class="agent" style="--lane:#68D391;left:80px;top:750px;width:1760px;height:128px;gap:22px"><div class="bar"></div><div style="width:500px"><div class="aname" style="font-size:32px">Quick checks</div><div class="note">after every change</div></div><div class="lbl" style="color:#68D391;font-weight:700;width:300px">seconds</div></div><div id="s6-k3_0" class="tick" style="left:1060px;top:784px"></div><div id="s6-k3_1" class="tick" style="left:1090px;top:784px"></div><div id="s6-k3_2" class="tick" style="left:1120px;top:784px"></div><div id="s6-k3_3" class="tick" style="left:1150px;top:784px"></div><div id="s6-k3_4" class="tick" style="left:1180px;top:784px"></div><div id="s6-k3_5" class="tick" style="left:1210px;top:784px"></div><div id="s6-k3_6" class="tick" style="left:1240px;top:784px"></div><div id="s6-k3_7" class="tick" style="left:1270px;top:784px"></div><div id="s6-k3_8" class="tick" style="left:1300px;top:784px"></div><div id="s6-k3_9" class="tick" style="left:1330px;top:784px"></div><div id="s6-k3_10" class="tick" style="left:1360px;top:784px"></div><div id="s6-k3_11" class="tick" style="left:1390px;top:784px"></div><div id="s6-k3_12" class="tick" style="left:1420px;top:784px"></div><div id="s6-k3_13" class="tick" style="left:1450px;top:784px"></div><div id="s6-k3_14" class="tick" style="left:1480px;top:784px"></div><div id="s6-k3_15" class="tick" style="left:1510px;top:784px"></div><div id="s6-k3_16" class="tick" style="left:1540px;top:784px"></div><div id="s6-k3_17" class="tick" style="left:1570px;top:784px"></div><div id="s6-k3_18" class="tick" style="left:1600px;top:784px"></div><div id="s6-k3_19" class="tick" style="left:1630px;top:784px"></div><div id="s6-k3_20" class="tick" style="left:1660px;top:784px"></div><div id="s6-k3_21" class="tick" style="left:1690px;top:784px"></div><div id="s6-k3_22" class="tick" style="left:1720px;top:784px"></div><div id="s6-k3_23" class="tick" style="left:1750px;top:784px"></div><div id="s6-k3_24" class="tick" style="left:1780px;top:784px"></div>
+
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+function hdrIn(p, t0) {
+  tl.fromTo('#'+p+'-tag', {opacity:0}, {opacity:1, duration:0.2, ease:'power2.out'}, t0);
+  tl.fromTo('#'+p+'-title', {opacity:0, filter:'blur(8px)'}, {opacity:1, filter:'blur(0px)', duration:0.2, ease:'power4.out'}, t0+0.1);
+  tl.fromTo('#'+p+'-sub', {opacity:0, filter:'blur(6px)'}, {opacity:1, filter:'blur(0px)', duration:0.2, ease:'power4.out'}, t0+0.35);
+}
+function popIn(sel, t, from) {
+  tl.fromTo(sel, Object.assign({opacity:0, scale:0.6}, from||{}), {opacity:1, scale:1, x:0, y:0, duration:0.35, ease:'back.out(1.6)'}, t);
+}
+function riseIn(sel, t, dy, stagger) {
+  tl.fromTo(sel, {opacity:0, y:dy||24}, {opacity:1, y:0, duration:0.45, ease:'expo.out', stagger:stagger||0}, t);
+}
+function blurIn(sel, t) {
+  tl.fromTo(sel, {opacity:0, filter:'blur(8px)'}, {opacity:1, filter:'blur(0px)', duration:0.2, ease:'power4.out'}, t);
+}
+function stampIn(sel, t, rot) {
+  tl.fromTo(sel, {opacity:0, scale:1.9, rotation:rot}, {opacity:1, scale:1, rotation:rot, duration:0.22, ease:'power4.in'}, t);
+}
+
+
+hdrIn('s6', 0.1);
+['#s6-r3','#s6-r2','#s6-r1','#s6-r0'].forEach((s,i)=>{
+  tl.fromTo(s, {opacity:0, y:30}, {opacity:1, y:0, duration:0.45, ease:'expo.out'}, 0.6 + i*0.12);
+});
+tl.fromTo('#s6-k1_0', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 2.20);
+tl.fromTo('#s6-k1_1', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 4.00);
+tl.fromTo('#s6-k2_0', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 1.40);
+tl.fromTo('#s6-k2_1', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 1.95);
+tl.fromTo('#s6-k2_2', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 2.50);
+tl.fromTo('#s6-k2_3', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 3.05);
+tl.fromTo('#s6-k2_4', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 3.60);
+tl.fromTo('#s6-k2_5', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 4.15);
+tl.fromTo('#s6-k2_6', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 4.70);
+tl.fromTo('#s6-k3_0', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 1.10);
+tl.fromTo('#s6-k3_1', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 1.27);
+tl.fromTo('#s6-k3_2', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 1.44);
+tl.fromTo('#s6-k3_3', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 1.61);
+tl.fromTo('#s6-k3_4', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 1.78);
+tl.fromTo('#s6-k3_5', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 1.95);
+tl.fromTo('#s6-k3_6', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 2.12);
+tl.fromTo('#s6-k3_7', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 2.29);
+tl.fromTo('#s6-k3_8', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 2.46);
+tl.fromTo('#s6-k3_9', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 2.63);
+tl.fromTo('#s6-k3_10', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 2.80);
+tl.fromTo('#s6-k3_11', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 2.97);
+tl.fromTo('#s6-k3_12', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 3.14);
+tl.fromTo('#s6-k3_13', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 3.31);
+tl.fromTo('#s6-k3_14', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 3.48);
+tl.fromTo('#s6-k3_15', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 3.65);
+tl.fromTo('#s6-k3_16', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 3.82);
+tl.fromTo('#s6-k3_17', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 3.99);
+tl.fromTo('#s6-k3_18', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 4.16);
+tl.fromTo('#s6-k3_19', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 4.33);
+tl.fromTo('#s6-k3_20', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 4.50);
+tl.fromTo('#s6-k3_21', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 4.67);
+tl.fromTo('#s6-k3_22', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 4.84);
+tl.fromTo('#s6-k3_23', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 5.01);
+tl.fromTo('#s6-k3_24', {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.12, ease:'power4.out'}, 5.18);
+
+tl.fromTo('#s6-ci', {opacity:0, scale:0.9}, {opacity:1, scale:1, duration:0.35, ease:'expo.out'}, 3.6);
+
+    tl.to('#s6-wrap', {opacity:0, filter:'blur(8px)', duration:0.22, ease:'power3.in'}, 5.70);
+    window.__timelines["s6"] = tl;
+  </script>
+</template>

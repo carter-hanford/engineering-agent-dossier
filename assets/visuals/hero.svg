@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="600" viewBox="0 0 1600 600" role="img" aria-labelledby="t0 d0">
+<title id="t0">Engineering Agent Dossier</title>
+<desc id="d0">Banner: Engineering Agent Dossier. How I run a team of AI coding agents on big projects, without the chaos.</desc>
+<defs>
+<pattern id="grid0" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#1A2A42" stroke-width="1"/></pattern>
+<style>.s{font-family:Inter,"Helvetica Neue",Arial,sans-serif}.m{font-family:"JetBrains Mono",Menlo,monospace}</style>
+</defs>
+<rect width="1600" height="600" fill="#0F1B2D"/>
+<rect width="1600" height="600" fill="url(#grid0)"/>
+<text x="1536" y="570" class="s" font-size="14" fill="#5E7391" text-anchor="end">engineering-agent-dossier · github.com/carter-hanford</text>
+<text x="64" y="170" class="m" font-size="16" fill="#F2A93B" letter-spacing="2">DOSSIER · OPERATING STANDARD</text>
+<text x="60" y="260" class="s" font-size="68" font-weight="700" fill="#F4F1EA">Engineering Agent Dossier</text>
+<text x="64" y="318" class="s" font-size="26" fill="#9FB0C8">How I run a team of AI coding agents on big projects,</text>
+<text x="64" y="354" class="s" font-size="26" fill="#9FB0C8">without the chaos</text>
+<rect x="64" y="420" width="129.8" height="38" rx="19" fill="#4FD1C5" fill-opacity="0.14" stroke="#4FD1C5" stroke-width="1.5"/>
+<text x="128.9" y="445.1" class="s" font-size="17" fill="#F4F1EA" text-anchor="middle">One rulebook</text>
+<rect x="205.8" y="420" width="106" height="38" rx="19" fill="#F6AD55" fill-opacity="0.14" stroke="#F6AD55" stroke-width="1.5"/>
+<text x="258.8" y="445.1" class="s" font-size="17" fill="#F4F1EA" text-anchor="middle">Clear jobs</text>
+<rect x="323.9" y="420" width="109.8" height="38" rx="19" fill="#7AA2F7" fill-opacity="0.14" stroke="#7AA2F7" stroke-width="1.5"/>
+<text x="378.7" y="445.1" class="s" font-size="17" fill="#F4F1EA" text-anchor="middle">Build once</text>
+<rect x="445.6" y="420" width="121.8" height="38" rx="19" fill="#68D391" fill-opacity="0.14" stroke="#68D391" stroke-width="1.5"/>
+<text x="506.6" y="445.1" class="s" font-size="17" fill="#F4F1EA" text-anchor="middle">Check often</text>
+<rect x="579.5" y="420" width="174.7" height="38" rx="19" fill="#F2A93B" fill-opacity="0.14" stroke="#F2A93B" stroke-width="1.5"/>
+<text x="666.8" y="445.1" class="s" font-size="17" fill="#F4F1EA" text-anchor="middle">You stay in charge</text>
+<line x1="1040" y1="99" x2="1040" y2="94" stroke="#7AA2F7" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1040" cy="93" r="2" fill="#7AA2F7"/>
+<circle cx="1040" cy="113" r="14" fill="none" stroke="#7AA2F7" stroke-width="2"/>
+<circle cx="1034.7" cy="112" r="2.1" fill="#7AA2F7"/>
+<circle cx="1045.3" cy="112" r="2.1" fill="#7AA2F7"/>
+<line x1="1068" y1="110" x2="1250" y2="110" stroke="#7AA2F7" stroke-width="3" stroke-linecap="round" stroke-opacity="0.7"/>
+<path d="M1250 110 C1310 110 1310 230 1366 230" fill="none" stroke="#7AA2F7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.7"/>
+<line x1="1040" y1="159" x2="1040" y2="154" stroke="#B794F4" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1040" cy="153" r="2" fill="#B794F4"/>
+<circle cx="1040" cy="173" r="14" fill="none" stroke="#B794F4" stroke-width="2"/>
+<circle cx="1034.7" cy="172" r="2.1" fill="#B794F4"/>
+<circle cx="1045.3" cy="172" r="2.1" fill="#B794F4"/>
+<line x1="1068" y1="170" x2="1250" y2="170" stroke="#B794F4" stroke-width="3" stroke-linecap="round" stroke-opacity="0.7"/>
+<path d="M1250 170 C1310 170 1310 248 1366 248" fill="none" stroke="#B794F4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.7"/>
+<line x1="1040" y1="219" x2="1040" y2="214" stroke="#F687B3" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1040" cy="213" r="2" fill="#F687B3"/>
+<circle cx="1040" cy="233" r="14" fill="none" stroke="#F687B3" stroke-width="2"/>
+<circle cx="1034.7" cy="232" r="2.1" fill="#F687B3"/>
+<circle cx="1045.3" cy="232" r="2.1" fill="#F687B3"/>
+<line x1="1068" y1="230" x2="1250" y2="230" stroke="#F687B3" stroke-width="3" stroke-linecap="round" stroke-opacity="0.7"/>
+<path d="M1250 230 C1310 230 1310 266 1366 266" fill="none" stroke="#F687B3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.7"/>
+<line x1="1040" y1="279" x2="1040" y2="274" stroke="#F6AD55" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1040" cy="273" r="2" fill="#F6AD55"/>
+<circle cx="1040" cy="293" r="14" fill="none" stroke="#F6AD55" stroke-width="2"/>
+<circle cx="1034.7" cy="292" r="2.1" fill="#F6AD55"/>
+<circle cx="1045.3" cy="292" r="2.1" fill="#F6AD55"/>
+<line x1="1068" y1="290" x2="1250" y2="290" stroke="#F6AD55" stroke-width="3" stroke-linecap="round" stroke-opacity="0.7"/>
+<path d="M1250 290 C1310 290 1310 284 1366 284" fill="none" stroke="#F6AD55" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.7"/>
+<line x1="1040" y1="339" x2="1040" y2="334" stroke="#68D391" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1040" cy="333" r="2" fill="#68D391"/>
+<circle cx="1040" cy="353" r="14" fill="none" stroke="#68D391" stroke-width="2"/>
+<circle cx="1034.7" cy="352" r="2.1" fill="#68D391"/>
+<circle cx="1045.3" cy="352" r="2.1" fill="#68D391"/>
+<line x1="1068" y1="350" x2="1250" y2="350" stroke="#68D391" stroke-width="3" stroke-linecap="round" stroke-opacity="0.7"/>
+<path d="M1250 350 C1310 350 1310 302 1366 302" fill="none" stroke="#68D391" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.7"/>
+<line x1="1040" y1="399" x2="1040" y2="394" stroke="#4FD1C5" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1040" cy="393" r="2" fill="#4FD1C5"/>
+<circle cx="1040" cy="413" r="14" fill="none" stroke="#4FD1C5" stroke-width="2"/>
+<circle cx="1034.7" cy="412" r="2.1" fill="#4FD1C5"/>
+<circle cx="1045.3" cy="412" r="2.1" fill="#4FD1C5"/>
+<line x1="1068" y1="410" x2="1250" y2="410" stroke="#4FD1C5" stroke-width="3" stroke-linecap="round" stroke-opacity="0.7"/>
+<path d="M1250 410 C1310 410 1310 320 1366 320" fill="none" stroke="#4FD1C5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.7"/>
+<path d="M1370 200 H1462 L1486 224 V350 H1370 Z" fill="#16263D" stroke="#4FD1C5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1462 200 V224 H1486" fill="none" stroke="#4FD1C5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1382" y="234" width="82.8" height="5" rx="2.5" fill="#4FD1C5" fill-opacity="0.35"/>
+<rect x="1382" y="246" width="59.8" height="5" rx="2.5" fill="#4FD1C5" fill-opacity="0.35"/>
+<rect x="1382" y="258" width="82.8" height="5" rx="2.5" fill="#4FD1C5" fill-opacity="0.35"/>
+<rect x="1382" y="270" width="59.8" height="5" rx="2.5" fill="#4FD1C5" fill-opacity="0.35"/>
+<rect x="1382" y="282" width="82.8" height="5" rx="2.5" fill="#4FD1C5" fill-opacity="0.35"/>
+<rect x="1382" y="294" width="59.8" height="5" rx="2.5" fill="#4FD1C5" fill-opacity="0.35"/>
+<text x="1428" y="380" class="s" font-size="17" font-weight="700" fill="#4FD1C5" text-anchor="middle">one rulebook</text>
+<g transform="rotate(-8 1180 505)"><rect x="1060" y="476" width="240" height="58" rx="6" fill="none" stroke="#F2A93B" stroke-width="3"/><rect x="1066" y="482" width="228" height="46" rx="4" fill="none" stroke="#F2A93B" stroke-width="1.2"/><text x="1180" y="515" class="m" font-size="26" font-weight="700" fill="#F2A93B" text-anchor="middle" letter-spacing="6">DOSSIER</text></g>
+</svg>

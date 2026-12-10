@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="t104 d104">
+<title id="t104">Build it once, use it everywhere</title>
+<desc id="d104">One shared brain holds all the logic and feeds the website, desktop app and phone app, which only display it.</desc>
+<defs>
+<pattern id="grid104" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#1A2A42" stroke-width="1"/></pattern>
+<style>.s{font-family:Inter,"Helvetica Neue",Arial,sans-serif}.m{font-family:"JetBrains Mono",Menlo,monospace}</style>
+</defs>
+<rect width="1600" height="900" fill="#0F1B2D"/>
+<rect width="1600" height="900" fill="url(#grid104)"/>
+<text x="64" y="90" class="m" font-size="16" fill="#F2A93B" letter-spacing="2">DOSSIER · 04</text>
+<text x="64" y="146" class="s" font-size="44" font-weight="700" fill="#F4F1EA">Build it once, use it everywhere</text>
+<text x="64" y="184" class="s" font-size="22" fill="#9FB0C8">The thinking happens in one shared brain. The website, desktop app and phone app just show the result.</text>
+<line x1="64" y1="212" x2="1536" y2="212" stroke="#2A3D5A" stroke-width="1" stroke-linecap="round"/>
+<text x="1536" y="870" class="s" font-size="14" fill="#5E7391" text-anchor="end">engineering-agent-dossier · github.com/carter-hanford</text>
+<rect x="100" y="256" width="520" height="480" rx="28" fill="#7AA2F7" fill-opacity="0.1" stroke="#7AA2F7" stroke-width="3"/>
+<text x="360" y="352" class="s" font-size="40" font-weight="700" fill="#F4F1EA" text-anchor="middle">Shared brain</text>
+<text x="360" y="392" class="s" font-size="20" fill="#9FB0C8" text-anchor="middle">All the logic, written once</text>
+<rect x="190" y="446" width="340" height="56" rx="10" fill="#7AA2F7" fill-opacity="0.16" stroke="#7AA2F7" stroke-width="1.5"/>
+<text x="360" y="481.2" class="s" font-size="20" fill="#F4F1EA" text-anchor="middle">How things work</text>
+<rect x="190" y="526" width="340" height="56" rx="10" fill="#7AA2F7" fill-opacity="0.16" stroke="#7AA2F7" stroke-width="1.5"/>
+<text x="360" y="561.2" class="s" font-size="20" fill="#F4F1EA" text-anchor="middle">What it remembers</text>
+<rect x="190" y="606" width="340" height="56" rx="10" fill="#7AA2F7" fill-opacity="0.16" stroke="#7AA2F7" stroke-width="1.5"/>
+<text x="360" y="641.2" class="s" font-size="20" fill="#F4F1EA" text-anchor="middle">What happens next</text>
+<path d="M624 496 L700 496 L700 330 L791 330" fill="none" stroke="#7AA2F7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M800 330 L788 336 L788 324 Z" fill="#7AA2F7"/>
+<rect x="825" y="282" width="130" height="96" rx="8" fill="#16263D" stroke="#B794F4" stroke-width="2.5"/>
+<line x1="825" y1="304" x2="955" y2="304" stroke="#B794F4" stroke-width="2" stroke-linecap="round"/>
+<circle cx="837" cy="293" r="3" fill="#B794F4"/>
+<circle cx="847" cy="293" r="3" fill="#B794F4"/>
+<circle cx="857" cy="293" r="3" fill="#B794F4"/>
+<rect x="835" y="314" width="110" height="54" rx="3" fill="#B794F4" fill-opacity="0.12"/>
+<text x="990" y="324" class="s" font-size="28" font-weight="700" fill="#F4F1EA">Website</text>
+<text x="990" y="356" class="s" font-size="19" fill="#9FB0C8">Just displays it. No logic of its own.</text>
+<path d="M624 496 L791 496" fill="none" stroke="#7AA2F7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M800 496 L788 502 L788 490 Z" fill="#7AA2F7"/>
+<rect x="825" y="446" width="130" height="84" rx="8" fill="#16263D" stroke="#B794F4" stroke-width="2.5"/>
+<rect x="833" y="454" width="114" height="68" rx="3" fill="#B794F4" fill-opacity="0.12"/>
+<line x1="890" y1="530" x2="890" y2="544" stroke="#B794F4" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="864" y1="546" x2="916" y2="546" stroke="#B794F4" stroke-width="3" stroke-linecap="round"/>
+<text x="990" y="490" class="s" font-size="28" font-weight="700" fill="#F4F1EA">Desktop app</text>
+<text x="990" y="522" class="s" font-size="19" fill="#9FB0C8">Just displays it. No logic of its own.</text>
+<path d="M624 496 L700 496 L700 662 L791 662" fill="none" stroke="#7AA2F7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M800 662 L788 668 L788 656 Z" fill="#7AA2F7"/>
+<rect x="860" y="610" width="60" height="104" rx="10" fill="#16263D" stroke="#B794F4" stroke-width="2.5"/>
+<rect x="866" y="622" width="48" height="74" rx="3" fill="#B794F4" fill-opacity="0.12"/>
+<circle cx="890" cy="705" r="3" fill="#B794F4"/>
+<text x="990" y="656" class="s" font-size="28" font-weight="700" fill="#F4F1EA">Phone app</text>
+<text x="990" y="688" class="s" font-size="19" fill="#9FB0C8">Just displays it. No logic of its own.</text>
+<rect x="64" y="778" width="1472" height="58" rx="12" fill="#F2A93B" fill-opacity="0.08" stroke="#F2A93B" stroke-width="1.5" stroke-opacity="0.6"/>
+<text x="90" y="815" class="s" font-size="21" font-weight="700" fill="#F2A93B">In plain terms:</text>
+<text x="248.5" y="815" class="s" font-size="21" fill="#F4F1EA">the logic lives in one place, so every device behaves the same.</text>
+</svg>

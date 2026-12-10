@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="t103 d103">
+<title id="t103">Everyone has one job</title>
+<desc id="d103">You at the top approving decisions, a coordinator passing work along, five AI teammates with one job each, and shared notes they all work from.</desc>
+<defs>
+<pattern id="grid103" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#1A2A42" stroke-width="1"/></pattern>
+<style>.s{font-family:Inter,"Helvetica Neue",Arial,sans-serif}.m{font-family:"JetBrains Mono",Menlo,monospace}</style>
+</defs>
+<rect width="1600" height="900" fill="#0F1B2D"/>
+<rect width="1600" height="900" fill="url(#grid103)"/>
+<text x="64" y="90" class="m" font-size="16" fill="#F2A93B" letter-spacing="2">DOSSIER · 03</text>
+<text x="64" y="146" class="s" font-size="44" font-weight="700" fill="#F4F1EA">Everyone has one job</text>
+<text x="64" y="184" class="s" font-size="22" fill="#9FB0C8">Each AI teammate owns one area. They pass work through shared notes, and you approve the big calls.</text>
+<line x1="64" y1="212" x2="1536" y2="212" stroke="#2A3D5A" stroke-width="1" stroke-linecap="round"/>
+<text x="1536" y="870" class="s" font-size="14" fill="#5E7391" text-anchor="end">engineering-agent-dossier · github.com/carter-hanford</text>
+<circle cx="800" cy="270" r="32" fill="#16263D" stroke="#F2A93B" stroke-width="2.5"/>
+<circle cx="800" cy="262.5" r="8.5" fill="none" stroke="#F2A93B" stroke-width="2.5"/>
+<path d="M784 288.8 C784 275.6 816 275.6 816 288.8" fill="none" stroke="#F2A93B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="846" y="266" class="s" font-size="22" font-weight="700" fill="#F4F1EA">You</text>
+<text x="846" y="290" class="s" font-size="17" fill="#9FB0C8">Approve the big decisions</text>
+<path d="M800 305 L800 331" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 4"/>
+<path d="M800 340 L794 328 L806 328 Z" fill="#9FB0C8"/>
+<clipPath id="c103_1"><rect x="620" y="342" width="360" height="78" rx="16"/></clipPath>
+<rect x="620" y="342" width="360" height="78" rx="16" fill="#16263D" stroke="#2A3D5A" stroke-width="2"/>
+<rect x="620" y="342" width="6" height="78" fill="#4FD1C5" clip-path="url(#c103_1)"/>
+<line x1="658" y1="371" x2="658" y2="366" stroke="#4FD1C5" stroke-width="2" stroke-linecap="round"/>
+<circle cx="658" cy="365" r="2" fill="#4FD1C5"/>
+<circle cx="658" cy="384" r="13" fill="none" stroke="#4FD1C5" stroke-width="2"/>
+<circle cx="653.1" cy="383" r="1.9" fill="#4FD1C5"/>
+<circle cx="662.9" cy="383" r="1.9" fill="#4FD1C5"/>
+<text x="684" y="377" class="s" font-size="20" font-weight="700" fill="#F4F1EA">Coordinator</text>
+<text x="684" y="399" class="s" font-size="16" fill="#9FB0C8">Passes work along</text>
+<line x1="800" y1="420" x2="800" y2="450" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="8 4"/>
+<line x1="200" y1="450" x2="1400" y2="450" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="8 4"/>
+<path d="M200 450 L200 471" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 4"/>
+<path d="M200 480 L194 468 L206 468 Z" fill="#9FB0C8"/>
+<path d="M500 450 L500 471" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 4"/>
+<path d="M500 480 L494 468 L506 468 Z" fill="#9FB0C8"/>
+<path d="M800 450 L800 471" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 4"/>
+<path d="M800 480 L794 468 L806 468 Z" fill="#9FB0C8"/>
+<path d="M1100 450 L1100 471" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 4"/>
+<path d="M1100 480 L1094 468 L1106 468 Z" fill="#9FB0C8"/>
+<path d="M1400 450 L1400 471" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 4"/>
+<path d="M1400 480 L1394 468 L1406 468 Z" fill="#9FB0C8"/>
+<text x="212" y="440" class="s" font-size="16" fill="#9FB0C8">hand-offs and questions only</text>
+<clipPath id="c103_2"><rect x="64" y="482" width="272" height="96" rx="16"/></clipPath>
+<rect x="64" y="482" width="272" height="96" rx="16" fill="#16263D" stroke="#2A3D5A" stroke-width="2"/>
+<rect x="64" y="482" width="6" height="96" fill="#7AA2F7" clip-path="url(#c103_2)"/>
+<line x1="102" y1="520" x2="102" y2="515" stroke="#7AA2F7" stroke-width="2" stroke-linecap="round"/>
+<circle cx="102" cy="514" r="2" fill="#7AA2F7"/>
+<circle cx="102" cy="533" r="13" fill="none" stroke="#7AA2F7" stroke-width="2"/>
+<circle cx="97.1" cy="532" r="1.9" fill="#7AA2F7"/>
+<circle cx="106.9" cy="532" r="1.9" fill="#7AA2F7"/>
+<text x="128" y="526" class="s" font-size="22" font-weight="700" fill="#F4F1EA">Logic</text>
+<text x="128" y="548" class="s" font-size="16" fill="#9FB0C8">How things work</text>
+<path d="M200 591 L200 625" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M200 634 L194 622 L206 622 Z" fill="#9FB0C8"/>
+<path d="M200 582 L206 594 L194 594 Z" fill="#9FB0C8"/>
+<clipPath id="c103_3"><rect x="364" y="482" width="272" height="96" rx="16"/></clipPath>
+<rect x="364" y="482" width="272" height="96" rx="16" fill="#16263D" stroke="#2A3D5A" stroke-width="2"/>
+<rect x="364" y="482" width="6" height="96" fill="#B794F4" clip-path="url(#c103_3)"/>
+<line x1="402" y1="520" x2="402" y2="515" stroke="#B794F4" stroke-width="2" stroke-linecap="round"/>
+<circle cx="402" cy="514" r="2" fill="#B794F4"/>
+<circle cx="402" cy="533" r="13" fill="none" stroke="#B794F4" stroke-width="2"/>
+<circle cx="397.1" cy="532" r="1.9" fill="#B794F4"/>
+<circle cx="406.9" cy="532" r="1.9" fill="#B794F4"/>
+<text x="428" y="526" class="s" font-size="22" font-weight="700" fill="#F4F1EA">Screens</text>
+<text x="428" y="548" class="s" font-size="16" fill="#9FB0C8">What people see</text>
+<path d="M500 591 L500 625" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M500 634 L494 622 L506 622 Z" fill="#9FB0C8"/>
+<path d="M500 582 L506 594 L494 594 Z" fill="#9FB0C8"/>
+<clipPath id="c103_4"><rect x="664" y="482" width="272" height="96" rx="16"/></clipPath>
+<rect x="664" y="482" width="272" height="96" rx="16" fill="#16263D" stroke="#2A3D5A" stroke-width="2"/>
+<rect x="664" y="482" width="6" height="96" fill="#F687B3" clip-path="url(#c103_4)"/>
+<line x1="702" y1="520" x2="702" y2="515" stroke="#F687B3" stroke-width="2" stroke-linecap="round"/>
+<circle cx="702" cy="514" r="2" fill="#F687B3"/>
+<circle cx="702" cy="533" r="13" fill="none" stroke="#F687B3" stroke-width="2"/>
+<circle cx="697.1" cy="532" r="1.9" fill="#F687B3"/>
+<circle cx="706.9" cy="532" r="1.9" fill="#F687B3"/>
+<text x="728" y="526" class="s" font-size="22" font-weight="700" fill="#F4F1EA">Devices</text>
+<text x="728" y="548" class="s" font-size="16" fill="#9FB0C8">Phone, web, desktop</text>
+<path d="M800 591 L800 625" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M800 634 L794 622 L806 622 Z" fill="#9FB0C8"/>
+<path d="M800 582 L806 594 L794 594 Z" fill="#9FB0C8"/>
+<clipPath id="c103_5"><rect x="964" y="482" width="272" height="96" rx="16"/></clipPath>
+<rect x="964" y="482" width="272" height="96" rx="16" fill="#16263D" stroke="#2A3D5A" stroke-width="2"/>
+<rect x="964" y="482" width="6" height="96" fill="#F6AD55" clip-path="url(#c103_5)"/>
+<line x1="1002" y1="520" x2="1002" y2="515" stroke="#F6AD55" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1002" cy="514" r="2" fill="#F6AD55"/>
+<circle cx="1002" cy="533" r="13" fill="none" stroke="#F6AD55" stroke-width="2"/>
+<circle cx="997.1" cy="532" r="1.9" fill="#F6AD55"/>
+<circle cx="1006.9" cy="532" r="1.9" fill="#F6AD55"/>
+<text x="1028" y="526" class="s" font-size="22" font-weight="700" fill="#F4F1EA">Graphics</text>
+<text x="1028" y="548" class="s" font-size="16" fill="#9FB0C8">Images and art</text>
+<path d="M1100 591 L1100 625" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1100 634 L1094 622 L1106 622 Z" fill="#9FB0C8"/>
+<path d="M1100 582 L1106 594 L1094 594 Z" fill="#9FB0C8"/>
+<clipPath id="c103_6"><rect x="1264" y="482" width="272" height="96" rx="16"/></clipPath>
+<rect x="1264" y="482" width="272" height="96" rx="16" fill="#16263D" stroke="#2A3D5A" stroke-width="2"/>
+<rect x="1264" y="482" width="6" height="96" fill="#68D391" clip-path="url(#c103_6)"/>
+<line x1="1302" y1="520" x2="1302" y2="515" stroke="#68D391" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1302" cy="514" r="2" fill="#68D391"/>
+<circle cx="1302" cy="533" r="13" fill="none" stroke="#68D391" stroke-width="2"/>
+<circle cx="1297.1" cy="532" r="1.9" fill="#68D391"/>
+<circle cx="1306.9" cy="532" r="1.9" fill="#68D391"/>
+<text x="1328" y="526" class="s" font-size="22" font-weight="700" fill="#F4F1EA">Quality check</text>
+<text x="1328" y="548" class="s" font-size="16" fill="#9FB0C8">Tests every change</text>
+<path d="M1400 591 L1400 625" fill="none" stroke="#9FB0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1400 634 L1394 622 L1406 622 Z" fill="#9FB0C8"/>
+<path d="M1400 582 L1406 594 L1394 594 Z" fill="#9FB0C8"/>
+<rect x="64" y="636" width="1472" height="118" rx="12" fill="#16263D" stroke="#4FD1C5" stroke-width="2"/>
+<path d="M96 660 H134 L148 674 V726 H96 Z" fill="#16263D" stroke="#4FD1C5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M134 660 V674 H148" fill="none" stroke="#4FD1C5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="108" y="684" width="25.2" height="5" rx="2.5" fill="#4FD1C5" fill-opacity="0.35"/>
+<rect x="108" y="696" width="18.2" height="5" rx="2.5" fill="#4FD1C5" fill-opacity="0.35"/>
+<rect x="108" y="708" width="25.2" height="5" rx="2.5" fill="#4FD1C5" fill-opacity="0.35"/>
+<path d="M126 664 H164 L178 678 V730 H126 Z" fill="#16263D" stroke="#4FD1C5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M164 664 V678 H178" fill="none" stroke="#4FD1C5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="138" y="688" width="25.2" height="5" rx="2.5" fill="#4FD1C5" fill-opacity="0.35"/>
+<rect x="138" y="700" width="18.2" height="5" rx="2.5" fill="#4FD1C5" fill-opacity="0.35"/>
+<rect x="138" y="712" width="25.2" height="5" rx="2.5" fill="#4FD1C5" fill-opacity="0.35"/>
+<path d="M156 668 H194 L208 682 V734 H156 Z" fill="#16263D" stroke="#4FD1C5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M194 668 V682 H208" fill="none" stroke="#4FD1C5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="168" y="692" width="25.2" height="5" rx="2.5" fill="#4FD1C5" fill-opacity="0.35"/>
+<rect x="168" y="704" width="18.2" height="5" rx="2.5" fill="#4FD1C5" fill-opacity="0.35"/>
+<rect x="168" y="716" width="25.2" height="5" rx="2.5" fill="#4FD1C5" fill-opacity="0.35"/>
+<text x="232" y="690" class="s" font-size="26" font-weight="700" fill="#4FD1C5">Shared notes</text>
+<text x="232" y="722" class="s" font-size="19" fill="#9FB0C8">Agreed plans every AI teammate works from, instead of arguing it out.</text>
+<rect x="64" y="778" width="1472" height="58" rx="12" fill="#F2A93B" fill-opacity="0.08" stroke="#F2A93B" stroke-width="1.5" stroke-opacity="0.6"/>
+<text x="90" y="815" class="s" font-size="21" font-weight="700" fill="#F2A93B">In plain terms:</text>
+<text x="248.5" y="815" class="s" font-size="21" fill="#F4F1EA">no stepping on each other's work, and no endless back-and-forth.</text>
+</svg>

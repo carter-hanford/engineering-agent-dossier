@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="t101 d101">
+<title id="t101">One big project, ten AI teammates, no rules</title>
+<desc id="d101">Four problems when many AI agents work on one project without rules: waiting in line for one machine, conflicting instructions, overwriting each other's work, and bugs fixed on one device only.</desc>
+<defs>
+<pattern id="grid101" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#1A2A42" stroke-width="1"/></pattern>
+<style>.s{font-family:Inter,"Helvetica Neue",Arial,sans-serif}.m{font-family:"JetBrains Mono",Menlo,monospace}</style>
+</defs>
+<rect width="1600" height="900" fill="#0F1B2D"/>
+<rect width="1600" height="900" fill="url(#grid101)"/>
+<text x="64" y="90" class="m" font-size="16" fill="#F2A93B" letter-spacing="2">DOSSIER · 01</text>
+<text x="64" y="146" class="s" font-size="44" font-weight="700" fill="#F4F1EA">One big project, ten AI teammates, no rules</text>
+<text x="64" y="184" class="s" font-size="22" fill="#9FB0C8">More AI teammates should mean more speed. Without shared rules, you get four kinds of chaos instead.</text>
+<line x1="64" y1="212" x2="1536" y2="212" stroke="#2A3D5A" stroke-width="1" stroke-linecap="round"/>
+<text x="1536" y="870" class="s" font-size="14" fill="#5E7391" text-anchor="end">engineering-agent-dossier · github.com/carter-hanford</text>
+<rect x="64" y="236" width="344" height="520" rx="12" fill="#16263D" stroke="#2A3D5A" stroke-width="2"/>
+<circle cx="96" cy="268" r="13" fill="#F56565"/>
+<path d="M91.4 263.4 L100.6 272.6 M100.6 263.4 L91.4 272.6" fill="none" stroke="#0F1B2D" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="282" y="343" width="92" height="118" rx="8" fill="#16263D" stroke="#9FB0C8" stroke-width="2.5"/>
+<rect x="292" y="357" width="72" height="22" rx="4" fill="none" stroke="#9FB0C8" stroke-width="1.5" stroke-opacity="0.7"/>
+<circle cx="352" cy="368" r="3.5" fill="#68D391"/>
+<rect x="292" y="391" width="72" height="22" rx="4" fill="none" stroke="#9FB0C8" stroke-width="1.5" stroke-opacity="0.7"/>
+<circle cx="352" cy="402" r="3.5" fill="#9FB0C8"/>
+<rect x="292" y="425" width="72" height="22" rx="4" fill="none" stroke="#9FB0C8" stroke-width="1.5" stroke-opacity="0.7"/>
+<circle cx="352" cy="436" r="3.5" fill="#9FB0C8"/>
+<line x1="108" y1="410" x2="108" y2="405" stroke="#7AA2F7" stroke-width="2" stroke-linecap="round"/>
+<circle cx="108" cy="404" r="2" fill="#7AA2F7"/>
+<circle cx="108" cy="426" r="16" fill="none" stroke="#7AA2F7" stroke-width="2"/>
+<circle cx="101.9" cy="425" r="2.4" fill="#7AA2F7"/>
+<circle cx="114.1" cy="425" r="2.4" fill="#7AA2F7"/>
+<line x1="154" y1="410" x2="154" y2="405" stroke="#B794F4" stroke-width="2" stroke-linecap="round"/>
+<circle cx="154" cy="404" r="2" fill="#B794F4"/>
+<circle cx="154" cy="426" r="16" fill="none" stroke="#B794F4" stroke-width="2"/>
+<circle cx="147.9" cy="425" r="2.4" fill="#B794F4"/>
+<circle cx="160.1" cy="425" r="2.4" fill="#B794F4"/>
+<line x1="200" y1="410" x2="200" y2="405" stroke="#F687B3" stroke-width="2" stroke-linecap="round"/>
+<circle cx="200" cy="404" r="2" fill="#F687B3"/>
+<circle cx="200" cy="426" r="16" fill="none" stroke="#F687B3" stroke-width="2"/>
+<circle cx="193.9" cy="425" r="2.4" fill="#F687B3"/>
+<circle cx="206.1" cy="425" r="2.4" fill="#F687B3"/>
+<line x1="246" y1="410" x2="246" y2="405" stroke="#F6AD55" stroke-width="2" stroke-linecap="round"/>
+<circle cx="246" cy="404" r="2" fill="#F6AD55"/>
+<circle cx="246" cy="426" r="16" fill="none" stroke="#F6AD55" stroke-width="2"/>
+<circle cx="239.9" cy="425" r="2.4" fill="#F6AD55"/>
+<circle cx="252.1" cy="425" r="2.4" fill="#F6AD55"/>
+<line x1="86" y1="458" x2="260" y2="458" stroke="#9FB0C8" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="173" y="504" class="s" font-size="16" fill="#9FB0C8" text-anchor="middle" font-style="italic">waiting...</text>
+<text x="92" y="566" class="s" font-size="24" font-weight="700" fill="#F4F1EA">Everyone waits in line</text>
+<text x="92" y="597" class="s" font-size="24" font-weight="700" fill="#F4F1EA">for one machine</text>
+<text x="92" y="646" class="s" font-size="18" fill="#9FB0C8">Ten AI teammates share one</text>
+<text x="92" y="672" class="s" font-size="18" fill="#9FB0C8">computer for big jobs, so most of</text>
+<text x="92" y="698" class="s" font-size="18" fill="#9FB0C8">them sit idle.</text>
+<rect x="440" y="236" width="344" height="520" rx="12" fill="#16263D" stroke="#2A3D5A" stroke-width="2"/>
+<circle cx="472" cy="268" r="13" fill="#F56565"/>
+<path d="M467.4 263.4 L476.6 272.6 M476.6 263.4 L467.4 272.6" fill="none" stroke="#0F1B2D" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="516" y1="350" x2="516" y2="345" stroke="#7AA2F7" stroke-width="2" stroke-linecap="round"/>
+<circle cx="516" cy="344" r="2" fill="#7AA2F7"/>
+<circle cx="516" cy="368" r="18" fill="none" stroke="#7AA2F7" stroke-width="2"/>
+<circle cx="509.2" cy="367" r="2.7" fill="#7AA2F7"/>
+<circle cx="522.8" cy="367" r="2.7" fill="#7AA2F7"/>
+<path d="M490 406 H528 L542 420 V472 H490 Z" fill="#16263D" stroke="#7AA2F7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M528 406 V420 H542" fill="none" stroke="#7AA2F7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="502" y="430" width="25.2" height="5" rx="2.5" fill="#7AA2F7" fill-opacity="0.35"/>
+<rect x="502" y="442" width="18.2" height="5" rx="2.5" fill="#7AA2F7" fill-opacity="0.35"/>
+<rect x="502" y="454" width="25.2" height="5" rx="2.5" fill="#7AA2F7" fill-opacity="0.35"/>
+<line x1="612" y1="350" x2="612" y2="345" stroke="#F687B3" stroke-width="2" stroke-linecap="round"/>
+<circle cx="612" cy="344" r="2" fill="#F687B3"/>
+<circle cx="612" cy="368" r="18" fill="none" stroke="#F687B3" stroke-width="2"/>
+<circle cx="605.2" cy="367" r="2.7" fill="#F687B3"/>
+<circle cx="618.8" cy="367" r="2.7" fill="#F687B3"/>
+<path d="M586 406 H624 L638 420 V472 H586 Z" fill="#16263D" stroke="#F687B3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M624 406 V420 H638" fill="none" stroke="#F687B3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="598" y="430" width="25.2" height="5" rx="2.5" fill="#F687B3" fill-opacity="0.35"/>
+<rect x="598" y="442" width="18.2" height="5" rx="2.5" fill="#F687B3" fill-opacity="0.35"/>
+<line x1="708" y1="350" x2="708" y2="345" stroke="#F6AD55" stroke-width="2" stroke-linecap="round"/>
+<circle cx="708" cy="344" r="2" fill="#F6AD55"/>
+<circle cx="708" cy="368" r="18" fill="none" stroke="#F6AD55" stroke-width="2"/>
+<circle cx="701.2" cy="367" r="2.7" fill="#F6AD55"/>
+<circle cx="714.8" cy="367" r="2.7" fill="#F6AD55"/>
+<path d="M682 406 H720 L734 420 V472 H682 Z" fill="#16263D" stroke="#F6AD55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M720 406 V420 H734" fill="none" stroke="#F6AD55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="694" y="430" width="25.2" height="5" rx="2.5" fill="#F6AD55" fill-opacity="0.35"/>
+<rect x="694" y="442" width="18.2" height="5" rx="2.5" fill="#F6AD55" fill-opacity="0.35"/>
+<rect x="694" y="454" width="25.2" height="5" rx="2.5" fill="#F6AD55" fill-opacity="0.35"/>
+<text x="612" y="504" class="s" font-size="16" fill="#9FB0C8" text-anchor="middle" font-style="italic">three versions of the rules</text>
+<text x="468" y="566" class="s" font-size="24" font-weight="700" fill="#F4F1EA">Everyone follows</text>
+<text x="468" y="597" class="s" font-size="24" font-weight="700" fill="#F4F1EA">different instructions</text>
+<text x="468" y="646" class="s" font-size="18" fill="#9FB0C8">Rules pile up and clash, so each</text>
+<text x="468" y="672" class="s" font-size="18" fill="#9FB0C8">AI teammate drifts in its own</text>
+<text x="468" y="698" class="s" font-size="18" fill="#9FB0C8">direction.</text>
+<rect x="816" y="236" width="344" height="520" rx="12" fill="#16263D" stroke="#2A3D5A" stroke-width="2"/>
+<circle cx="848" cy="268" r="13" fill="#F56565"/>
+<path d="M843.4 263.4 L852.6 272.6 M852.6 263.4 L843.4 272.6" fill="none" stroke="#0F1B2D" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="880" y1="382" x2="880" y2="377" stroke="#7AA2F7" stroke-width="2" stroke-linecap="round"/>
+<circle cx="880" cy="376" r="2" fill="#7AA2F7"/>
+<circle cx="880" cy="402" r="20" fill="none" stroke="#7AA2F7" stroke-width="2"/>
+<circle cx="872.4" cy="401" r="3" fill="#7AA2F7"/>
+<circle cx="887.6" cy="401" r="3" fill="#7AA2F7"/>
+<line x1="1096" y1="382" x2="1096" y2="377" stroke="#B794F4" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1096" cy="376" r="2" fill="#B794F4"/>
+<circle cx="1096" cy="402" r="20" fill="none" stroke="#B794F4" stroke-width="2"/>
+<circle cx="1088.4" cy="401" r="3" fill="#B794F4"/>
+<circle cx="1103.6" cy="401" r="3" fill="#B794F4"/>
+<path d="M956 360 H1004 L1020 376 V444 H956 Z" fill="#16263D" stroke="#4FD1C5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1004 360 V376 H1020" fill="none" stroke="#4FD1C5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="968" y="386" width="36" height="5" rx="2.5" fill="#4FD1C5" fill-opacity="0.35"/>
+<rect x="968" y="398" width="26" height="5" rx="2.5" fill="#4FD1C5" fill-opacity="0.35"/>
+<rect x="968" y="410" width="36" height="5" rx="2.5" fill="#4FD1C5" fill-opacity="0.35"/>
+<rect x="968" y="422" width="26" height="5" rx="2.5" fill="#4FD1C5" fill-opacity="0.35"/>
+<path d="M908 402 L939 402" fill="none" stroke="#7AA2F7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M948 402 L936 408 L936 396 Z" fill="#7AA2F7"/>
+<path d="M1068 402 L1037 402" fill="none" stroke="#B794F4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1028 402 L1040 396 L1040 408 Z" fill="#B794F4"/>
+<text x="988" y="504" class="s" font-size="16" fill="#9FB0C8" text-anchor="middle" font-style="italic">same file, two editors</text>
+<text x="844" y="566" class="s" font-size="24" font-weight="700" fill="#F4F1EA">They redo or overwrite</text>
+<text x="844" y="597" class="s" font-size="24" font-weight="700" fill="#F4F1EA">each other's work</text>
+<text x="844" y="646" class="s" font-size="18" fill="#9FB0C8">Two AI teammates change the</text>
+<text x="844" y="672" class="s" font-size="18" fill="#9FB0C8">same thing and undo each other's</text>
+<text x="844" y="698" class="s" font-size="18" fill="#9FB0C8">progress.</text>
+<rect x="1192" y="236" width="344" height="520" rx="12" fill="#16263D" stroke="#2A3D5A" stroke-width="2"/>
+<circle cx="1224" cy="268" r="13" fill="#F56565"/>
+<path d="M1219.4 263.4 L1228.6 272.6 M1228.6 263.4 L1219.4 272.6" fill="none" stroke="#0F1B2D" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1255.5" y="352.6" width="57" height="98.8" rx="9.5" fill="#16263D" stroke="#B794F4" stroke-width="2.5"/>
+<rect x="1261.2" y="364" width="45.6" height="70.3" rx="2.8" fill="#B794F4" fill-opacity="0.12"/>
+<circle cx="1284" cy="442.8" r="2.8" fill="#B794F4"/>
+<circle cx="1314" cy="350" r="13" fill="#68D391"/>
+<path d="M1308.4 350.5 L1312.6 354.6 L1320 345.4" fill="none" stroke="#0F1B2D" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1366.2" y="356.4" width="123.5" height="91.2" rx="7.6" fill="#16263D" stroke="#B794F4" stroke-width="2.5"/>
+<line x1="1366.2" y1="377.3" x2="1489.8" y2="377.3" stroke="#B794F4" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1377.7" cy="366.8" r="2.8" fill="#B794F4"/>
+<circle cx="1387.2" cy="366.8" r="2.8" fill="#B794F4"/>
+<circle cx="1396.7" cy="366.8" r="2.8" fill="#B794F4"/>
+<rect x="1375.8" y="386.8" width="104.5" height="51.3" rx="2.8" fill="#B794F4" fill-opacity="0.12"/>
+<circle cx="1480" cy="350" r="13" fill="#F56565"/>
+<path d="M1475.4 345.4 L1484.6 354.6 M1484.6 345.4 L1475.4 354.6" fill="none" stroke="#0F1B2D" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1364" y="504" class="s" font-size="16" fill="#9FB0C8" text-anchor="middle" font-style="italic">only one app got the fix</text>
+<text x="1220" y="566" class="s" font-size="24" font-weight="700" fill="#F4F1EA">Fixed on the phone, still</text>
+<text x="1220" y="597" class="s" font-size="24" font-weight="700" fill="#F4F1EA">broken online</text>
+<text x="1220" y="646" class="s" font-size="18" fill="#9FB0C8">A bug gets patched in the phone</text>
+<text x="1220" y="672" class="s" font-size="18" fill="#9FB0C8">app while the website keeps the</text>
+<text x="1220" y="698" class="s" font-size="18" fill="#9FB0C8">same bug.</text>
+<rect x="64" y="778" width="1472" height="58" rx="12" fill="#F2A93B" fill-opacity="0.08" stroke="#F2A93B" stroke-width="1.5" stroke-opacity="0.6"/>
+<text x="90" y="815" class="s" font-size="21" font-weight="700" fill="#F2A93B">In plain terms:</text>
+<text x="248.5" y="815" class="s" font-size="21" fill="#F4F1EA">adding AI teammates without rules adds traffic jams and repeat bugs, not speed.</text>
+</svg>

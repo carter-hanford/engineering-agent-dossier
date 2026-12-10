@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" role="img" aria-labelledby="t9 d9">
+<title id="t9">Where the rules live in a monorepo</title>
+<desc id="d9">Wireframe of a monorepo file tree with a root CLAUDE.md holding the precedence block, the dossier, untouched skills, and short scoped CLAUDE.md files in core, web, mobile and assets, with callouts.</desc>
+<defs>
+<pattern id="grid9" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#1A2A42" stroke-width="1"/></pattern>
+<style>.s{font-family:Inter,"Helvetica Neue",Arial,sans-serif}.m{font-family:"JetBrains Mono",Menlo,monospace}</style>
+</defs>
+<rect width="1600" height="1200" fill="#0F1B2D"/>
+<rect width="1600" height="1200" fill="url(#grid9)"/>
+<text x="64" y="90" class="m" font-size="16" fill="#F2A93B" letter-spacing="2">DOSSIER · FIG 09 · WIREFRAME</text>
+<text x="64" y="146" class="s" font-size="44" font-weight="700" fill="#F4F1EA">Where the rules live in a monorepo</text>
+<text x="64" y="184" class="s" font-size="22" fill="#9FB0C8">One dossier at the root. Each big folder gets a short CLAUDE.md that points back to it.</text>
+<line x1="64" y1="212" x2="1536" y2="212" stroke="#2A3D5A" stroke-width="1" stroke-linecap="round"/>
+<text x="1536" y="1170" class="s" font-size="14" fill="#5E7391" text-anchor="end">engineering-agent-dossier · github.com/carter-hanford</text>
+<text x="64" y="1170" class="s" font-size="14" fill="#5E7391">Source: ENGINEERING-AGENT-DOSSIER.md § 1.A to 1.C</text>
+<rect x="64" y="236" width="540" height="700" rx="12" fill="none" stroke="#9FB0C8" stroke-width="1.5" stroke-opacity="0.7"/>
+<text x="88" y="270" class="m" font-size="14" fill="#9FB0C8" letter-spacing="2">repo tree</text>
+<text x="92" y="316" class="m" font-size="17" font-weight="700" fill="#F4F1EA">my-app/</text>
+<line x1="104" y1="356" x2="118" y2="356" stroke="#2A3D5A" stroke-width="1.5" stroke-linecap="round"/>
+<text x="126" y="362" class="m" font-size="17" fill="#4FD1C5">CLAUDE.md</text>
+<text x="234.1" y="362" class="s" font-size="14" fill="#9FB0C8">root + precedence block</text>
+<line x1="104" y1="402" x2="118" y2="402" stroke="#2A3D5A" stroke-width="1.5" stroke-linecap="round"/>
+<text x="126" y="408" class="m" font-size="17" fill="#4FD1C5">ENGINEERING-AGENT-DOSSIER.md</text>
+<line x1="104" y1="448" x2="118" y2="448" stroke="#2A3D5A" stroke-width="1.5" stroke-linecap="round"/>
+<text x="126" y="454" class="m" font-size="17" font-weight="700" fill="#9FB0C8">skills/</text>
+<text x="213.6" y="454" class="s" font-size="14" fill="#9FB0C8">untouched</text>
+<line x1="138" y1="494" x2="152" y2="494" stroke="#2A3D5A" stroke-width="1.5" stroke-linecap="round"/>
+<text x="160" y="500" class="m" font-size="15" fill="#9FB0C8" fill-opacity="0.7">tdd/ prototype/ diagnosing-bugs/ ...</text>
+<line x1="104" y1="540" x2="118" y2="540" stroke="#2A3D5A" stroke-width="1.5" stroke-linecap="round"/>
+<text x="126" y="546" class="m" font-size="17" font-weight="700" fill="#7AA2F7">core/</text>
+<line x1="138" y1="586" x2="152" y2="586" stroke="#2A3D5A" stroke-width="1.5" stroke-linecap="round"/>
+<text x="160" y="592" class="m" font-size="17" fill="#4FD1C5">CLAUDE.md</text>
+<text x="268.1" y="592" class="s" font-size="14" fill="#9FB0C8">~25 lines</text>
+<line x1="104" y1="632" x2="118" y2="632" stroke="#2A3D5A" stroke-width="1.5" stroke-linecap="round"/>
+<text x="126" y="638" class="m" font-size="17" font-weight="700" fill="#B794F4">web/</text>
+<line x1="138" y1="678" x2="152" y2="678" stroke="#2A3D5A" stroke-width="1.5" stroke-linecap="round"/>
+<text x="160" y="684" class="m" font-size="17" fill="#4FD1C5">CLAUDE.md</text>
+<text x="268.1" y="684" class="s" font-size="14" fill="#9FB0C8">~25 lines</text>
+<line x1="104" y1="724" x2="118" y2="724" stroke="#2A3D5A" stroke-width="1.5" stroke-linecap="round"/>
+<text x="126" y="730" class="m" font-size="17" font-weight="700" fill="#B794F4">mobile/</text>
+<line x1="138" y1="770" x2="152" y2="770" stroke="#2A3D5A" stroke-width="1.5" stroke-linecap="round"/>
+<text x="160" y="776" class="m" font-size="17" fill="#4FD1C5">CLAUDE.md</text>
+<text x="268.1" y="776" class="s" font-size="14" fill="#9FB0C8">~25 lines</text>
+<line x1="104" y1="816" x2="118" y2="816" stroke="#2A3D5A" stroke-width="1.5" stroke-linecap="round"/>
+<text x="126" y="822" class="m" font-size="17" font-weight="700" fill="#F6AD55">assets/</text>
+<line x1="138" y1="862" x2="152" y2="862" stroke="#2A3D5A" stroke-width="1.5" stroke-linecap="round"/>
+<text x="160" y="868" class="m" font-size="17" fill="#4FD1C5">CLAUDE.md</text>
+<text x="268.1" y="868" class="s" font-size="14" fill="#9FB0C8">~25 lines</text>
+<line x1="104" y1="328" x2="104" y2="816" stroke="#2A3D5A" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="138" y1="466" x2="138" y2="494" stroke="#2A3D5A" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="138" y1="558" x2="138" y2="586" stroke="#2A3D5A" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="138" y1="650" x2="138" y2="678" stroke="#2A3D5A" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="138" y1="742" x2="138" y2="770" stroke="#2A3D5A" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="138" y1="834" x2="138" y2="862" stroke="#2A3D5A" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="580" cy="356" r="13" fill="#F2A93B"/>
+<text x="580" y="361" class="s" font-size="14" font-weight="700" fill="#0F1B2D" text-anchor="middle">A</text>
+<circle cx="580" cy="678" r="13" fill="#F2A93B"/>
+<text x="580" y="683" class="s" font-size="14" font-weight="700" fill="#0F1B2D" text-anchor="middle">B</text>
+<rect x="64" y="960" width="540" height="170" rx="12" fill="none" stroke="#9FB0C8" stroke-width="1.5" stroke-opacity="0.7"/>
+<text x="88" y="1000" class="s" font-size="20" font-weight="700" fill="#F4F1EA">Why scoped files?</text>
+<text x="88" y="1032" class="s" font-size="16" fill="#9FB0C8">An agent working in web/ loads about 25 lines about web/, not</text>
+<text x="88" y="1055" class="s" font-size="16" fill="#9FB0C8">200+ lines of unrelated domain context.</text>
+<text x="88" y="1096" class="s" font-size="16" fill="#9FB0C8">skills/ is never edited. Projects adapt it, not fork it.</text>
+<path d="M593 356 H640 V266 H680" fill="none" stroke="#9FB0C8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5" stroke-opacity="0.8"/>
+<rect x="680" y="236" width="856" height="330" rx="12" fill="none" stroke="#9FB0C8" stroke-width="1.5" stroke-opacity="0.7"/>
+<line x1="680" y1="280" x2="1536" y2="280" stroke="#9FB0C8" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.5"/>
+<circle cx="706" cy="258" r="13" fill="#F2A93B"/>
+<text x="706" y="263" class="s" font-size="14" font-weight="700" fill="#0F1B2D" text-anchor="middle">A</text>
+<text x="732" y="264" class="m" font-size="16" font-weight="700" fill="#4FD1C5">CLAUDE.md (root)</text>
+<text x="1516" y="264" class="s" font-size="14" fill="#9FB0C8" text-anchor="end">the precedence block</text>
+<text x="708" y="320" class="m" font-size="16" font-weight="700" fill="#4FD1C5">## Precedence (higher wins)</text>
+<text x="708" y="354" class="m" font-size="16" fill="#F4F1EA">1. Human lead's direct prompt</text>
+<text x="708" y="384" class="m" font-size="16" fill="#F4F1EA">2. ENGINEERING-AGENT-DOSSIER.md</text>
+<text x="708" y="414" class="m" font-size="16" fill="#F4F1EA">3. Specs / ADRs / CONTEXT.md</text>
+<text x="708" y="444" class="m" font-size="16" fill="#F4F1EA">4. skills/ (constrained by 2 and 3)</text>
+<rect x="708" y="486" width="620" height="9" rx="4.5" fill="#2A3D5A"/>
+<rect x="708" y="508" width="520" height="9" rx="4.5" fill="#2A3D5A"/>
+<rect x="708" y="530" width="680" height="9" rx="4.5" fill="#2A3D5A"/>
+<path d="M593 678 H640 V636 H680" fill="none" stroke="#9FB0C8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5" stroke-opacity="0.8"/>
+<rect x="680" y="606" width="856" height="524" rx="12" fill="none" stroke="#9FB0C8" stroke-width="1.5" stroke-opacity="0.7"/>
+<line x1="680" y1="650" x2="1536" y2="650" stroke="#9FB0C8" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.5"/>
+<circle cx="706" cy="628" r="13" fill="#F2A93B"/>
+<text x="706" y="633" class="s" font-size="14" font-weight="700" fill="#0F1B2D" text-anchor="middle">B</text>
+<text x="732" y="634" class="m" font-size="16" font-weight="700" fill="#4FD1C5">web/CLAUDE.md</text>
+<text x="1516" y="634" class="s" font-size="14" fill="#9FB0C8" text-anchor="end">about 25 lines, same shape in every folder</text>
+<text x="708" y="702" class="m" font-size="16" font-weight="700" fill="#4FD1C5">## Pointer to the dossier</text>
+<text x="708" y="734" class="m" font-size="15" fill="#F4F1EA">Read ../ENGINEERING-AGENT-DOSSIER.md first.</text>
+<text x="708" y="788" class="m" font-size="16" font-weight="700" fill="#4FD1C5">## Public seams</text>
+<rect x="708" y="810" width="520" height="9" rx="4.5" fill="#2A3D5A"/>
+<rect x="708" y="832" width="440" height="9" rx="4.5" fill="#2A3D5A"/>
+<text x="708" y="896" class="m" font-size="16" font-weight="700" fill="#4FD1C5">## Test commands</text>
+<rect x="708" y="918" width="380" height="9" rx="4.5" fill="#2A3D5A"/>
+<rect x="708" y="940" width="460" height="9" rx="4.5" fill="#2A3D5A"/>
+<text x="708" y="1004" class="m" font-size="16" font-weight="700" fill="#4FD1C5">## Skill adapter</text>
+<rect x="700" y="1022" width="816" height="86" rx="8" fill="#4FD1C5" fill-opacity="0.06" stroke="#4FD1C5" stroke-width="1.5" stroke-opacity="0.6"/>
+<text x="716" y="1048" class="s" font-size="16" fill="#F4F1EA">When running /tdd in this UI folder, test logic in core/ and UI behavior at DOM / accessibility seams.</text>
+<text x="716" y="1072" class="s" font-size="16" fill="#F4F1EA">Never snapshot internal state.</text>
+</svg>

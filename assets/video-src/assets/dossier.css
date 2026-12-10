@@ -1,0 +1,25 @@
+/* Dossier visual language (assets/brand/BRAND.md), scaled 1.2x from 1600x900 to 1920x1080. */
+.hdr { position: absolute; left: 80px; top: 64px; width: 1500px; }
+.tag { font-family: "JetBrains Mono", Menlo, monospace; font-size: 28px; color: #F2A93B; letter-spacing: 0.06em; }
+.title { font-family: Inter, Arial, sans-serif; font-weight: 700; font-size: 58px; color: #F4F1EA; margin-top: 10px; letter-spacing: -0.01em; line-height: 1.1; }
+.sub { font-family: Inter, Arial, sans-serif; font-size: 30px; color: #9FB0C8; margin-top: 12px; line-height: 1.3; }
+.lbl { font-family: Inter, Arial, sans-serif; font-size: 30px; color: #F4F1EA; }
+.note { font-family: Inter, Arial, sans-serif; font-size: 28px; color: #9FB0C8; }
+.mono { font-family: "JetBrains Mono", Menlo, monospace; }
+.panel { position: absolute; background: #16263D; border: 2px solid #2A3D5A; border-radius: 14px; }
+.agent { position: absolute; background: #16263D; border: 2px solid #2A3D5A; border-radius: 19px; overflow: hidden; display: flex; align-items: center; gap: 16px; padding: 0 22px 0 30px; }
+.agent .bar { position: absolute; left: 0; top: 0; bottom: 0; width: 7px; background: var(--lane); }
+.bot { flex: none; width: 40px; height: 40px; border-radius: 50%; border: 3px solid var(--lane); position: relative; }
+.bot i { position: absolute; top: 14px; width: 7px; height: 7px; border-radius: 50%; background: var(--lane); }
+.bot i:first-child { left: 9px; } .bot i:last-child { right: 9px; }
+.aname { font-family: Inter, Arial, sans-serif; font-weight: 700; font-size: 28px; color: #F4F1EA; line-height: 1.15; white-space: nowrap; }
+.arole { font-family: "JetBrains Mono", Menlo, monospace; font-size: 22px; color: #9FB0C8; white-space: nowrap; }
+.doc { position: absolute; display: flex; align-items: center; justify-content: center; font-family: "JetBrains Mono", Menlo, monospace; font-size: 28px; color: #4FD1C5; }
+.doc svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.doc span { position: relative; }
+.stamp { position: absolute; border: 5px solid #F2A93B; border-radius: 8px; color: #F2A93B; font-family: Inter, Arial, sans-serif; font-weight: 900; letter-spacing: 0.12em; padding: 8px 22px; text-transform: uppercase; white-space: nowrap; }
+.num { flex: none; width: 44px; height: 44px; border-radius: 50%; background: #F2A93B; color: #0F1B2D; font-family: Inter, Arial, sans-serif; font-weight: 900; font-size: 24px; display: flex; align-items: center; justify-content: center; }
+.human { position: absolute; border-radius: 50%; border: 4px solid #F2A93B; }
+.human svg { width: 100%; height: 100%; }
+.badge { position: absolute; width: 48px; height: 48px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #0F1B2D; font-family: Inter, Arial, sans-serif; font-weight: 900; font-size: 28px; }
+.ok { background: #68D391; } .bad { background: #F56565; }

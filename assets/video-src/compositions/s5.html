@@ -1,0 +1,78 @@
+<template>
+  <link rel="stylesheet" href="assets/dossier.css" />
+  <style>
+    #root { position: absolute; inset: 0; }
+    #s5-wrap { position: absolute; inset: 0; }
+
+  </style>
+  <div id="root" data-composition-id="s5" data-width="1920" data-height="1080">
+    <div id="s5-wrap">
+
+  <div class="hdr"><div id="s5-tag" class="tag">DOSSIER · FIG 04</div><h2 id="s5-title" class="title">Build it once, use it everywhere</h2><p id="s5-sub" class="sub">One shared brain does the thinking. Every screen just displays it.</p></div>
+  <div id="s5-sh0" class="panel" style="left:600px;top:320px;width:260px;height:120px;border-color:#B794F4;display:flex;flex-direction:column;justify-content:center;padding-left:24px;gap:6px"><div class="lbl" style="color:#B794F4;font-weight:700">website</div><div class="mono" style="font-size:24px;color:#9FB0C8">showing: <span style="position:relative;display:inline-block"><span id="s5-v0a">old</span><span id="s5-v0b" style="position:absolute;left:0;top:0;color:#7AA2F7">new</span></span></div></div><div id="s5-sh1" class="panel" style="left:900px;top:320px;width:260px;height:120px;border-color:#B794F4;display:flex;flex-direction:column;justify-content:center;padding-left:24px;gap:6px"><div class="lbl" style="color:#B794F4;font-weight:700">desktop</div><div class="mono" style="font-size:24px;color:#9FB0C8">showing: <span style="position:relative;display:inline-block"><span id="s5-v1a">old</span><span id="s5-v1b" style="position:absolute;left:0;top:0;color:#7AA2F7">new</span></span></div></div><div id="s5-sh2" class="panel" style="left:1200px;top:320px;width:260px;height:120px;border-color:#B794F4;display:flex;flex-direction:column;justify-content:center;padding-left:24px;gap:6px"><div class="lbl" style="color:#B794F4;font-weight:700">phone</div><div class="mono" style="font-size:24px;color:#9FB0C8">showing: <span style="position:relative;display:inline-block"><span id="s5-v2a">old</span><span id="s5-v2b" style="position:absolute;left:0;top:0;color:#7AA2F7">new</span></span></div></div>
+  <div id="s5-core" class="panel" style="left:560px;top:620px;width:940px;height:290px;border-color:#7AA2F7">
+    <div class="mono" style="position:absolute;left:28px;top:22px;color:#7AA2F7;font-size:34px;font-family:Inter,Arial,sans-serif;font-weight:700">Shared brain</div>
+    <div class="note" style="position:absolute;left:28px;top:226px">rules, data and decisions, written once</div>
+    <div id="s5-state" class="panel" style="left:520px;top:90px;width:370px;height:110px;border-color:#7AA2F7;background:#0F1B2D;display:flex;align-items:center;padding-left:28px">
+      <div class="mono" style="font-size:30px;color:#F4F1EA">knows: <span style="position:relative;display:inline-block"><span id="s5-sa">old</span><span id="s5-sb" style="position:absolute;left:0;top:0;color:#7AA2F7">new</span></span></div></div>
+  </div>
+  <div id="s5-hook" class="panel" style="left:80px;top:690px;width:300px;height:110px;display:flex;align-items:center;justify-content:center">
+    <div class="lbl">New message</div></div>
+  <div id="s5-l1" class="note" style="position:absolute;left:80px;top:830px;width:420px">Something happens</div>
+  <svg id="s5-svg" style="position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:visible">
+    <line id="s5-arr" x1="384" y1="745" x2="1066" y2="745" stroke="#9FB0C8" stroke-width="3" stroke-linecap="round" stroke-dasharray="682" stroke-dashoffset="682"/>
+    <polygon id="s5-head" points="1078,745 1058,734 1058,756" fill="#9FB0C8"/>
+    <g id="s5-obs" stroke="#9FB0C8" stroke-width="3" stroke-dasharray="10 5" fill="none">
+      <path d="M1150 710 L730 444"/><path d="M1240 710 L1030 444"/><path d="M1330 710 L1330 444"/>
+    </g>
+  </svg>
+  <div id="s5-ev" style="position:absolute;left:372px;top:733px;width:24px;height:24px;border-radius:50%;background:#7AA2F7"></div>
+  <div id="s5-l2" class="note" style="position:absolute;left:1540px;top:520px;width:320px">Each screen shows what the brain knows.</div>
+
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+function hdrIn(p, t0) {
+  tl.fromTo('#'+p+'-tag', {opacity:0}, {opacity:1, duration:0.2, ease:'power2.out'}, t0);
+  tl.fromTo('#'+p+'-title', {opacity:0, filter:'blur(8px)'}, {opacity:1, filter:'blur(0px)', duration:0.2, ease:'power4.out'}, t0+0.1);
+  tl.fromTo('#'+p+'-sub', {opacity:0, filter:'blur(6px)'}, {opacity:1, filter:'blur(0px)', duration:0.2, ease:'power4.out'}, t0+0.35);
+}
+function popIn(sel, t, from) {
+  tl.fromTo(sel, Object.assign({opacity:0, scale:0.6}, from||{}), {opacity:1, scale:1, x:0, y:0, duration:0.35, ease:'back.out(1.6)'}, t);
+}
+function riseIn(sel, t, dy, stagger) {
+  tl.fromTo(sel, {opacity:0, y:dy||24}, {opacity:1, y:0, duration:0.45, ease:'expo.out', stagger:stagger||0}, t);
+}
+function blurIn(sel, t) {
+  tl.fromTo(sel, {opacity:0, filter:'blur(8px)'}, {opacity:1, filter:'blur(0px)', duration:0.2, ease:'power4.out'}, t);
+}
+function stampIn(sel, t, rot) {
+  tl.fromTo(sel, {opacity:0, scale:1.9, rotation:rot}, {opacity:1, scale:1, rotation:rot, duration:0.22, ease:'power4.in'}, t);
+}
+
+
+hdrIn('s5', 0.1);
+riseIn('#s5-sh0,#s5-sh1,#s5-sh2', 0.6, 24, 0.1);
+tl.fromTo('#s5-core', {opacity:0, y:30}, {opacity:1, y:0, duration:0.5, ease:'expo.out'}, 0.9);
+tl.fromTo('#s5-hook', {opacity:0, x:-40}, {opacity:1, x:0, duration:0.45, ease:'expo.out'}, 1.2);
+tl.fromTo('#s5-arr', {strokeDashoffset:682}, {strokeDashoffset:0, duration:0.5, ease:'power2.inOut'}, 1.6);
+tl.fromTo('#s5-head', {opacity:0}, {opacity:1, duration:0.1}, 2.05);
+blurIn('#s5-l1', 1.7);
+tl.fromTo('#s5-ev', {opacity:0, x:0}, {opacity:1, x:0, duration:0.1}, 2.2);
+tl.fromTo('#s5-ev', {x:0}, {x:700, duration:0.7, ease:'power2.inOut', immediateRender:false}, 2.3);
+tl.fromTo('#s5-ev', {opacity:1}, {opacity:0, duration:0.12, immediateRender:false}, 3.0);
+tl.fromTo('#s5-sa', {opacity:1}, {opacity:0, duration:0.12}, 3.0);
+tl.fromTo('#s5-sb', {opacity:0}, {opacity:1, duration:0.15}, 3.05);
+tl.fromTo('#s5-obs', {opacity:0}, {opacity:1, duration:0.3}, 3.3);
+for (let i=0;i<3;i++) {
+  tl.fromTo('#s5-v'+i+'a', {opacity:1}, {opacity:0, duration:0.12}, 3.6 + i*0.08);
+  tl.fromTo('#s5-v'+i+'b', {opacity:0}, {opacity:1, duration:0.15}, 3.65 + i*0.08);
+}
+blurIn('#s5-l2', 3.7);
+
+    tl.to('#s5-wrap', {opacity:0, filter:'blur(8px)', duration:0.22, ease:'power3.in'}, 5.70);
+    window.__timelines["s5"] = tl;
+  </script>
+</template>

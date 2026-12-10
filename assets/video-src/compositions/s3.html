@@ -1,0 +1,52 @@
+<template>
+  <link rel="stylesheet" href="assets/dossier.css" />
+  <style>
+    #root { position: absolute; inset: 0; }
+    #s3-wrap { position: absolute; inset: 0; }
+
+  </style>
+  <div id="root" data-composition-id="s3" data-width="1920" data-height="1080">
+    <div id="s3-wrap">
+
+  <div class="hdr"><div id="s3-tag" class="tag">DOSSIER · FIG 02</div><h2 id="s3-title" class="title">Chain of command</h2><p id="s3-sub" class="sub">When instructions clash, the higher one wins.</p></div>
+  <div id="s3-t0" class="agent" style="--lane:#F2A93B;left:300px;top:300px;width:1220px;height:120px;gap:24px;padding-left:36px;border-color:#F2A93B"><div class="bar"></div><div class="num">1</div><div class="human" style="position:relative;width:64px;height:64px;flex:none"><svg viewBox="0 0 100 100"><circle cx="50" cy="38" r="15" fill="none" stroke="#F2A93B" stroke-width="5"/><path d="M22 82 C24 62 76 62 78 82" fill="none" stroke="#F2A93B" stroke-width="5" stroke-linecap="round"/></svg></div><div class="aname" style="font-size:36px;width:340px">You (final say)</div><div class="note" style="">Your direct instructions.</div></div><div id="s3-t1" class="agent" style="--lane:#4FD1C5;left:300px;top:440px;width:1220px;height:120px;gap:24px;padding-left:36px;border-color:#4FD1C5"><div class="bar"></div><div class="num">2</div><div class="aname" style="font-size:36px;width:340px">Team rulebook</div><div class="note" style="">One rulebook everyone reads first.</div></div><div id="s3-t2" class="agent" style="--lane:#9FB0C8;left:300px;top:580px;width:1220px;height:120px;gap:24px;padding-left:36px;"><div class="bar"></div><div class="num">3</div><div class="aname" style="font-size:36px;width:340px">Project notes</div><div class="note" style="">Decisions about this project.</div></div><div id="s3-t3" class="agent" style="--lane:#9FB0C8;left:300px;top:720px;width:1220px;height:120px;gap:24px;padding-left:36px;"><div class="bar"></div><div class="num">4</div><div class="aname" style="font-size:36px;width:340px">General know-how</div><div class="note" style="">Good habits. Never beats the rulebook.</div></div>
+  <svg id="s3-arrow" style="position:absolute;left:1560px;top:300px;width:60px;height:540px;overflow:visible">
+    <line x1="30" y1="536" x2="30" y2="14" stroke="#F2A93B" stroke-width="3" stroke-linecap="round"/>
+    <polygon points="30,0 18,22 42,22" fill="#F2A93B"/></svg>
+  <div id="s3-wins" class="lbl" style="position:absolute;left:1640px;top:300px;width:220px;color:#F2A93B;font-weight:700">Higher wins</div>
+
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+function hdrIn(p, t0) {
+  tl.fromTo('#'+p+'-tag', {opacity:0}, {opacity:1, duration:0.2, ease:'power2.out'}, t0);
+  tl.fromTo('#'+p+'-title', {opacity:0, filter:'blur(8px)'}, {opacity:1, filter:'blur(0px)', duration:0.2, ease:'power4.out'}, t0+0.1);
+  tl.fromTo('#'+p+'-sub', {opacity:0, filter:'blur(6px)'}, {opacity:1, filter:'blur(0px)', duration:0.2, ease:'power4.out'}, t0+0.35);
+}
+function popIn(sel, t, from) {
+  tl.fromTo(sel, Object.assign({opacity:0, scale:0.6}, from||{}), {opacity:1, scale:1, x:0, y:0, duration:0.35, ease:'back.out(1.6)'}, t);
+}
+function riseIn(sel, t, dy, stagger) {
+  tl.fromTo(sel, {opacity:0, y:dy||24}, {opacity:1, y:0, duration:0.45, ease:'expo.out', stagger:stagger||0}, t);
+}
+function blurIn(sel, t) {
+  tl.fromTo(sel, {opacity:0, filter:'blur(8px)'}, {opacity:1, filter:'blur(0px)', duration:0.2, ease:'power4.out'}, t);
+}
+function stampIn(sel, t, rot) {
+  tl.fromTo(sel, {opacity:0, scale:1.9, rotation:rot}, {opacity:1, scale:1, rotation:rot, duration:0.22, ease:'power4.in'}, t);
+}
+
+
+hdrIn('s3', 0.1);
+['#s3-t3','#s3-t2','#s3-t1','#s3-t0'].forEach((s,i)=>{
+  tl.fromTo(s, {opacity:0, y:-70}, {opacity:1, y:0, duration:0.45, ease:'expo.out'}, 0.8 + i*0.45);
+});
+tl.fromTo('#s3-arrow', {opacity:0, scaleY:0}, {opacity:1, scaleY:1, transformOrigin:'50% 100%', duration:0.5, ease:'power3.out'}, 2.8);
+blurIn('#s3-wins', 3.2);
+
+    tl.to('#s3-wrap', {opacity:0, filter:'blur(8px)', duration:0.22, ease:'power3.in'}, 5.20);
+    window.__timelines["s3"] = tl;
+  </script>
+</template>
